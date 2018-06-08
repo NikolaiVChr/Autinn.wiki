@@ -18,8 +18,10 @@ Currently at version 0.6.4
 
 [https://github.com/NikolaiVChr/Autinn/releases|Download here]
 
-==Feedback and suggestions==
+==Feedback, bugs and suggestions==
 
-Post issues on the [https://github.com/NikolaiVChr/Autinn/issues|issue page] for that. :)
+Post on the [https://github.com/NikolaiVChr/Autinn/issues|issue-page] for that. :)
+
+==History==
 
 [[Changelog]]
