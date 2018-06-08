@@ -6,29 +6,10 @@ Currently at version 0.6.4
 
 [[Bass|Bass - Bass/acid synth]]
 
-[[Saw|Saw - Oscillator]]
-
-[[Square|Square - Oscillator]]
-
-[[Sjip|Sjip - Oscillator]]
-
-[[Jette|Jette - Oscillator]]
-
-[[Oxcart|Oxcart - Oscillator]]
+[[Oscillators|Oscillators]]
 
 
 
-## Saw
-
-A special saw oscillator. Goes well with Bass module.
-
-![Autinn Saw](https://s19.postimg.cc/ag91h9uhv/saw.png)
-
-## Square
-
-A special square oscillator. Goes well with Bass module.
-
-![Autinn Square](https://s19.postimg.cc/9qq94x1o3/square.png)
 
 ## Flora
 
@@ -42,15 +23,7 @@ The linearity knob is to adjust for how strong the input signal is. The stronger
 
 It attenuate around 24dB/octave. The cutoff attenuation is in the 12dB range.
 
-## Jette
 
-Oscillator. Control the fundamental and its harmonics amplitudes with the sliders.
-
-![Autinn Jette](https://s19.postimg.cc/at0fnen1f/jette.png)
-
-The button selects waveform.
-
-Approx up to -5.9V to 5.9V output.
 
 ## Digi
 
@@ -74,15 +47,7 @@ Converts to and from uni/bi CV voltages.
 
 ![Autinn Digi](https://s19.postimg.cc/wc8owbb9v/conv.png)
 
-## Oxcart
 
-Oscillator with a frequency knob and a CV in.
-
-![Autinn Oxcart](https://s19.postimg.cc/917gsj69f/oxcart.png)
-
-It is a very aggresive sound.
-
-Approx -1V to +5V output.
 
 ## DC
 
@@ -139,13 +104,7 @@ The vibrato is not modulation of volume or pitch, its a real vibrato effect.
 
 No clipping.
 
-## Sjip
 
-An oscillator with a very rounded waveform.
-
-Approx. +-5V output.
-
-![Autinn Sjip](https://s13.postimg.cc/w6lpr80hj/sjip.png)
 
 ## Vxy
 
