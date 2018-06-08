@@ -1,0 +1,136 @@
+## Changelog
+0.6.4
+* Added Conv module.
+* Added Digi module.
+* Added Deadband module.
+
+0.6.3
+* Added 2 missing screws in Vibrato module.
+* In Bass module accented notes filter sweep now has faster attack to make fast notes sound better. Slow notes will sound slightly less wauwy, but the tradeoff had to be made.
+* Increased max value for resonance knob in Bass module.
+* Many filter sweep envelope and volume envelope changes in Bass module.
+* Added button to Bass that can switch input from gate to trigger.
+* Added red light on Bass that will indicate oscillator gain is stressing the filter and might be soft clipped too much.
+* Added Vxy module.
+
+0.6.2
+* Saw and Square module now morph between wave forms at lower frequencies than before.
+* Made Flora and Bass passband gain not decrease too much when turning up resonance.
+* Made some minor adjustments to accented envelopes in Bass module.
+* Decreased MOD ENV range from 0-7500 to 0-4500 in Bass module.
+* Increased VCA envelope decay in Bass module.
+* Added Vibrato module.
+* Added Mera module.
+* Fixed missing screws on all panels.
+
+0.6.1
+* Made the Rails delay lower.
+
+0.6.0
+* Ported Autinn modules to Rack v0.6. (consider this a beta build for now)
+
+0.5.21
+* Autodafe compiled a mac binary, thank you!
+* Fixed in Bass that accented notes were not attack softened when resonance was high.
+* Increased the softening of accented notes at high resonance in Bass.
+* Slightly increased range of cutoff knob in Bass.
+* Changed the Bass filter to be pure 24dB.
+* Added CV inputs to Bass module. So the module is a bit wider now.
+* Removed description from Rack plugin module list. And sorted the list.
+* Renamed Retri to Flora.
+* Added Saw and Square oscillator modules.
+* Removed sustain from Bass.
+* Made Bass VCA envelope have linear attack, as its a declicker only anyway.
+* Removed saturation at output, too expensive.
+* Some more envelope changes to Bass.
+* Removed clicky retrigger in Bass vca envelope.
+* Made increased env mod decrease amount of extra pitch on accented notes in Bass.
+* Declicked vca from filter envelope also.
+
+0.5.1.20
+* Added a bass synth
+
+0.5.1.19
+* Jette shape now works with randomize context menu.
+* Flopper aliasing is now damped at lower sampling rates. I need to use better algorithm for anti-aliasing it, but won't be this release.
+* Retri cutoff upper range limited, it did not behave well at the max positions anyway.
+* Default position of linearity knob in Retri increased a bit to better match standard +-5V PP input.
+* Upsampling in Retri is now better algorithm.
+* Added DC, an AC to DC module.
+* Removed high frequency DC offset (for real this time) from Oxcart by improving anti-aliasing. This also fixed amplitude changing with pitch.
+* Made all oscillator lights blink speed dependent on frequency.
+* Decreased the voltage of Oxcart to better conform with VCV standards.
+
+0.5.1.18
+* Updated graphics some more.
+* Renamed Retri drive to linearity, is more accurate.
+
+0.5.1.17
+* Removed temperature knob and light from Retri. And rearranged knobs. Due to the way Rack indexes ports/knobs, this will probably mess up any patches with Retri, and it will have to be tuned/replugged again.
+* Removed DC offset from Oxcart, except for a very tiny part.
+* Made Jette anti-aliasing a little faster.
+* Added Sjip oscillator. A little softer on the ears than a sine wave, IMO.
+* Made initialize work on shape in Jette.
+* Updated graphics a little.
+
+0.5.1.16
+* Removed the knob from Rails.
+* Set default freq on Oxcart to be C instead of A. If this change will mess up your patch and it really matters to you, please complain in issues and I might change it back.
+* Added Jette Oscillator module.
+* Added Aura, another mono to stereo module.
+* Added some color to the knobs.
+
+0.5.1.15
+* Optimized some code.
+
+0.5.1.14
+* Compiled binaries for Linux also.
+* Small graphical change.
+
+0.5.1.12
+* Added knob to Rails.
+
+0.5.1.11
+* Added Rails mono to stereo module.
+
+0.5.1.10
+* The Retri cutoff frequency is now constantly auto-tuned to match desired cutoff as a function of sampling rate.
+* The Retri resonance power is now autotuned to be approx constant (for resonance setting of less than 2/3) until higher frequencies.
+* Retri can now self-oscillate at very high resonance setting.
+* CPU consumption of Retri is now significant higher. Good sound costs..
+
+0.5.1.9
+* Changed graphics to make color less look like wires.
+* Added Amp module.
+
+0.5.1.8
+* Realigned all graphics and added some color to the backgrounds.
+
+0.5.1.7
+* Fixed a bug in the Retri output algorithm.
+* Added drive knob to Retri.
+* Increased temperature range on Retri.
+
+0.5.1.6
+* Added Flopper.
+
+0.5.1.5
+* Added Dirt.
+
+0.5.1.4
+* Removed voltage knobs from Retri to avoid output being too attenuated.
+* Reduced max resonance in Retri to 75% of what it was before.
+
+0.5.1.3
+* Anti-aliased the oscillator.
+
+0.5.1.2
+* Added a Oxcart oscillator.
+
+0.5.1.1 
+* Fixed filter saturation light.
+* Introduced half step delay, to help on phase shifting.
+* Added fine control knob of voltage.
+
+0.5.1.0
+* Made Retri filter.
