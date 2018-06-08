@@ -1,5 +1,14 @@
-# Autinn VCV Rack plugin
+=Autinn VCV Rack plugin=
+Click on the right side-menu to see manual for each module.
 
+
+
+[[Bass|Bass - Bass/acid synth]]
+[[Saw|Saw - Oscillator]]
+[[Square|Square - Oscillator]]
+[[Sjip|Sjip - Oscillator]]
+[[Jette|Jette - Oscillator]]
+[[Oxcart|Oxcart - Oscillator]]
 ## Bass
 
 A bass synth emulating a classic hardware synth.
