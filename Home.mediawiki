@@ -22,7 +22,7 @@ Currently at version 0.6.4
 
 ==Feedback, bugs and suggestions==
 
-Post on the [https://github.com/NikolaiVChr/Autinn/issues] for that. :)
+Post on the [https://github.com/NikolaiVChr/Autinn/issues Autinn issue tracker] for that. :)
 
 ==History==
 
