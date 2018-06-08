@@ -6,7 +6,7 @@ Currently at version 0.6.4
 
 ==Manual==
 
-[[Bass|Bass - Bass/acid synth]]
+[[Bass|Bass - A bass/acid synth module]]
 
 [[Oscillators|Oscillators]]
 
