@@ -18,7 +18,7 @@ Currently at version 0.6.4
 
 ==Download==
 
-[https://github.com/NikolaiVChr/Autinn/releases|Download here]
+[https://github.com/NikolaiVChr/Autinn/releases Download here]
 
 ==Feedback, bugs and suggestions==
 
