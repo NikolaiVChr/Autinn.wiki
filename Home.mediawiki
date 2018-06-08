@@ -1,8 +1,10 @@
-=Autinn VCV Rack plugin=
+=Autinn VCV Rack plug-in=
 
 Currently at version 0.6.4
 
 [[https://s19.postimg.cc/fyxw4821v/autinn.png|The Autinn plug-in modules]]
+
+==Manual==
 
 [[Bass|Bass - Bass/acid synth]]
 
