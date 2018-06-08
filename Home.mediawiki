@@ -11,10 +11,6 @@ Currently at version 0.6.4
 [[Flora|Flora - Low-pass filter]]
 
 
-
-
-
-
 ## Digi
 
 Digitizes a voltage, into discrete steps. Steps can be from 0V (smooth) to 1V (very jagged).
@@ -124,22 +120,14 @@ Mono to fake stereo converter. It doesn't pan, the output power is still the sam
 
 ![Autinn Rails](https://s13.postimg.cc/tcikdrb5z/rails.png)
 
-## Dirt
-
-Might remove it soon, as haven't found a any use for it and don't feel like improving it.
-
-Just a very simple high-pass filter.
-
-![Autinn Dirt](https://s19.postimg.cc/omoscg7wz/dirt.png)
-
-## Download
-
-https://github.com/NikolaiVChr/Autinn/releases
 
 
+==Download==
 
-## Feedback and suggestions
+[https://github.com/NikolaiVChr/Autinn/releases|Download here]
 
-Post issues on the github page for that. :)
+==Feedback and suggestions==
+
+Post issues on the [https://github.com/NikolaiVChr/Autinn/issues|issue page] for that. :)
 
 [[Changelog]]
