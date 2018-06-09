@@ -23,3 +23,5 @@ If accented notes are sent in very quick succession the filter will open more up
 I opted for no built in oscillator as people probably have their favorites. So its recommended to experiment with waveforms, slide, accent and frequencies. I mostly used Autinn Saw and Square to test with. The red light next to OSC input will indicate oscillator volume is so high its stressing the filter and might be soft clipped too much. Also beware that OSC input of more than +-7.5V might result in hard clipping on accented notes.
 
 If the GATE input is set to gate the note output will end when the GATE is off. Is it set to trigger, the note will play out until next note. Do not mistake this for sustain, there is no sustain.
+
+[[https://s19.postimg.cc/qbxyvzxar/bass_lights.png|Bass module top rows of lights]]
