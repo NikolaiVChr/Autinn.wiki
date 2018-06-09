@@ -6,7 +6,7 @@ Oscillator. Control the fundamental and its harmonics amplitudes with the slider
 
 The button selects waveform.
 
-Can output above -8V to 8V, depending on slider settings. At max slider settings, no more than 5.9V magnitude.
+Its possible to get output above -8V to 8V, depending on slider settings. At max slider settings, no more than 5.9V magnitude.
 
 ## Saw
 
