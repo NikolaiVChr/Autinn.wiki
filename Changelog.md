@@ -1,4 +1,7 @@
 ## Changelog
+0.6.4b
+* Made a darker color scheme for the modules.
+
 0.6.4
 * Added Conv module.
 * Added Digi module.
