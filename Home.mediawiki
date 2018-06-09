@@ -2,7 +2,7 @@
 
 Currently at version 0.6.4
 
-[[https://s19.postimg.cc/fyxw4821v/autinn.png|The Autinn plug-in modules]]
+[[https://s19.postimg.cc/e5uzggm6b/autinn_black.png|The Autinn plug-in modules]]
 
 ==Manual==
 
