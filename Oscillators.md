@@ -6,7 +6,7 @@ Oscillator. Control the fundamental and its harmonics amplitudes with the slider
 
 The button selects waveform.
 
-Approx up to -5.9V to 5.9V output.
+Can output above -8V to 8V, depending on slider settings. At max slider settings, no more than 5.9V magnitude.
 
 ## Saw
 
@@ -14,11 +14,15 @@ A special saw oscillator. Goes well with [[Bass]] module.
 
 ![Autinn Saw](https://s19.postimg.cc/5u3tsstk3/saw_b.png)
 
+Approx. +-5V output.
+
 ## Square
 
 A special square oscillator. Goes well with [[Bass]] module.
 
 ![Autinn Square](https://s19.postimg.cc/qr01xh70j/square_b.png)
+
+Approx. +-5V output.
 
 ## Oxcart
 
