@@ -2,7 +2,7 @@
 
 Simple Amplifier/attenuator. The yellow light will turn on when output signal amplitude peaks above +-10V.
 
-![Autinn Amp](https://s19.postimg.cc/ws6ualgqb/amp.png)
+![Autinn Amp](https://s19.postimg.cc/hj7tgokhv/amp_b.png)
 
 Max 6dB amplification. Middle setting of knob is 0dB.
 
@@ -16,6 +16,6 @@ Use pre in/out into another module, then from that module use post in/out.
 
 Suggested usage: For non-linear DSP modules without drive or linearity knobs.
 
-![Autinn Mera](https://s19.postimg.cc/4jykgh203/mera.png)
+![Autinn Mera](https://s19.postimg.cc/4rtna8fvn/mera_b.png)
 
 No clipping.
