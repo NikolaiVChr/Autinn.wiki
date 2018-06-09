@@ -2,7 +2,7 @@
 
 A lowpass filter emulating a 4-pole transistor ladder.
 
-![Autinn Flora](https://s19.postimg.cc/4fbck6d0j/flora.png)
+![Autinn Flora](https://s19.postimg.cc/9dpriktoz/flora_b.png)
 
 When input is unplugged or go silent at very high resonance setting it can self-oscillate, if resonance is dialed too low again, it will stop and the procedure have to be repeated to get it going again.
 
@@ -16,4 +16,4 @@ Might remove it soon, as haven't found a any use for it and don't feel like impr
 
 Just a very simple high-pass filter.
 
-![Autinn Dirt](https://s19.postimg.cc/omoscg7wz/dirt.png)
+![Autinn Dirt](https://s19.postimg.cc/wrxquhw6r/dirt_b.png)
