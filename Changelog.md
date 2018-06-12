@@ -1,11 +1,11 @@
 ## Changelog
 0.6.5
-Bass: Moved the gate/trig button.
-Vibrato: Added CV inputs for flanger and frequency.
-Flora: Made cutoff CV be 1V/Oct.
-Flora: Made cutoff knob be logarithmic.
-Flora: Replaced linearity with drive knob and CV.
-Bass: Made a filter adjustment.
+* Bass: Moved the gate/trig button.
+* Vibrato: Added CV inputs for flanger and frequency.
+* Flora: Made cutoff CV be 1V/Oct.
+* Flora: Made cutoff knob be logarithmic.
+* Flora: Replaced linearity with drive knob and CV.
+* Bass: Made a filter adjustment.
 
 0.6.4b
 * Made a darker color scheme for the modules.
