@@ -52,9 +52,9 @@ The knob and CV determines which voltage the switch from top to bottom will take
 
 Vibrato effect with optional Flanger.
 
-The vibrato is not modulation of volume or pitch, its a real vibrato effect.
+The vibrato is not only modulation of volume or pitch, its delay based.
 
-![Autinn Vibrato](https://s19.postimg.cc/yjqppgkpf/vibrato_b.png)
+![Autinn Vibrato](https://s19.postimg.cc/w6tg5yk4j/vibrato_b.png)
 
 No clipping.
 
