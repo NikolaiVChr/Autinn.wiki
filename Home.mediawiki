@@ -6,19 +6,21 @@ Currently at version 0.6.4
 
 ==Manual==
 
+[[Filters|Filters]]
+
 [[Bass|Bass - A bass/acid synth module]]
 
 [[Oscillators|Oscillators]]
-
-[[Filters|Filters]]
 
 [[VCA|VCAs]]
 
 [[Misc|Effects and utils]]
 
+[[Standards|Autinn Standards]]
+
 ==Download==
 
-[https://github.com/NikolaiVChr/Autinn/releases Download here]
+Subscribe to the plugin on the VCV plug-in page: [https://vcvrack.com/plugins.html link]
 
 ==Feedback, bugs and suggestions==
 
