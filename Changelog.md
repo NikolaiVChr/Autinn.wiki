@@ -1,4 +1,7 @@
 ## Changelog
+0.6.6
+* Flora: Fixed that the anti-aliasing was broken.
+
 0.6.5
 * Bass: Moved the gate/trig button.
 * Vibrato: Added CV inputs for flanger and frequency.
