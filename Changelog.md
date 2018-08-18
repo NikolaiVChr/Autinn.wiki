@@ -1,4 +1,7 @@
 ## Changelog
+0.6.7
+* Flora: Protection against edge case of non-finite output.
+
 0.6.6
 * Flora: Fixed that the anti-aliasing was broken.
 
