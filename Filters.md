@@ -6,7 +6,7 @@ A low-pass filter emulating a 4-pole transistor ladder.
 
 It attenuate around 24dB/octave.
 
-It tries to recreate the classic warm sound of the original analog transistor filter.
+It tries to recreate the classic warm sound of the original analog transistor-ladder filter.
 
 **CUTOFF**
 
@@ -18,8 +18,10 @@ The drive control the input gain. Lower gain will make the filter give a more li
 
 **RESONANCE**
 
-When input is unplugged or go silent at very high resonance setting it can self-oscillate, if resonance is dialed too low again, it will stop and the procedure have to be repeated to get it going again.
+When input is unplugged, go silent or drive is turned fully counter-clockwise at very high resonance setting it can self-oscillate, if resonance is dialed too low again, it will stop and the procedure have to be repeated to get it going again.
+
+The self resonance is a sine wave, not programmed that way, but just appears as a consequence of how the way the filter replicates the analog circuit.
 
 ## Dirt
 
-The Dirt module has been removed.
+The Dirt module has been removed from the plugin.
