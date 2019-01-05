@@ -1,4 +1,9 @@
 ## Changelog
+0.6.8
+* Flora: Higher pole decimation filters.
+* Flora: Passband gain compensation amount selectable via context menu.
+* Flora: Better protection against non finite numbers.
+
 0.6.7
 * Flora: Protection against edge case of non-finite output.
 
