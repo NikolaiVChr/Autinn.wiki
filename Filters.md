@@ -18,7 +18,7 @@ The drive control the input gain. Lower gain will make the filter give a more li
 
 **RESONANCE**
 
-When input is unplugged, go silent or drive is turned fully counter-clockwise at very high resonance setting it can self-oscillate, if resonance is dialed too low again, it will stop and the procedure have to be repeated to get it going again.
+When input is unplugged, go silent or drive is turned fully counter-clockwise at very high resonance setting it can self-oscillate.
 
 The self resonance is a sine wave, not programmed that way, but just appears as a consequence of how the way the filter replicates the analog circuit.
 
