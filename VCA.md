@@ -14,7 +14,7 @@ Module that amplifies/attenuates before some other module, then after the module
 
 Use pre in/out into another module, then from that module use post in/out.
 
-Suggested usage: For non-linear DSP modules without drive or linearity knobs.
+Suggested usage: For non-linear DSP modules without drive or with too limited drive.
 
 ![Autinn Mera](https://s19.postimg.cc/4rtna8fvn/mera_b.png)
 
