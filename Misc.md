@@ -84,6 +84,8 @@ You have to press the apply button each time you change the source listening ang
 
 ## Rails
 
+_This module will be removed in next Autinn version._
+
 Mono to fake stereo converter. It doesn't pan, the output power is still the same in both channels, but a delay in one channel.
 
 ![Autinn Rails](https://s19.postimg.cc/k0jko0wpf/rails_b.png)
