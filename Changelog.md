@@ -1,4 +1,11 @@
 ## Changelog
+0.6.9
+* Increased knob and CV octave ranges on the oscillators.
+* Bass: Many changes to volume and filter envelopes of accented notes.
+* Rails: Removed from plugin.
+* Switched all upsampling and decimation to Rack DSP API.
+* Better anti-aliasing on some of the modules.
+
 0.6.8
 * Flora: Higher pole decimation filters.
 * Flora: Passband gain compensation amount selectable via context menu.
