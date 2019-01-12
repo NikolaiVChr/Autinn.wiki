@@ -1,8 +1,9 @@
 ## Changelog
 0.6.9
-* Increased knob and CV octave ranges on the oscillators.
-* Bass: Many changes to volume and filter envelopes of accented notes.
-* Rails: Removed from plugin.
+* Rack minimum version 0.6.2b now required for several modules.
+* Increased knob and CV octave ranges on the oscillators. (shouldn't affect old patches)
+* Bass: Many changes to volume and filter envelopes of accented notes. (will affect sound of patches that uses accent, but hopefully to the better)
+* Rails: Removed from plugin. (Can easily be replaced by any delay module)
 * Switched all upsampling and decimation to Rack DSP API.
 * Better anti-aliasing on some of the modules.
 
