@@ -38,6 +38,8 @@ Is meant for audio, not CV signals.
 
 ## Flopper
 
+_Build after an idea by Jim Patchell_
+
 Takes the top part of the wave from input 1, and the lower part from input 2 to output 1.
 
 Does the opposite for output 2.
