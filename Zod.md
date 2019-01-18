@@ -1,1 +1,74 @@
-WIP
+Work in progress, coming soon to VCV..
+
+![Autinn Zod](https://i.postimg.cc/NGT2CJXv/Autinn-Zod.png)
+
+# Zod - Dynamic range manipulator module
+A combined Compressor, Expander, Limiter, and Noise-gate.
+
+## Top knob row - Thresholds
+These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal are summed before RMS/peak detection.
+
+**Noisegate:** Below this RMS detection, gain is cut off.
+
+**Expander:** Below this RMS detection, gain is lowered according to set expansion. This will increase the sound dynamics. If knee is enabled the transition to unity is smoother.
+
+**Compressor:** Above this RMS detection threshold, the gain is reduced. This will decrease the sound dynamics. If knee is enabled the transition from unity is smoother.
+
+**Limiter:** Above this peak detection, gain will be lowered.
+
+## Second knob row
+**Average:** RMS average time. The time used for RMS detection of input gain. The output signal is also delayed by this amount of time. From 1ms to 350ms linear.
+
+**Attack:** Used for smoothing a rise in the gain applied for Expander, Unity and Compressor. From 1ms to 2.6s logarithmic.
+
+**Release:** Used for smoothing a fall in the gain applied for Expander, Unity, Compressor and Limiter. From 1ms to 5s logarithmic.
+
+**L.attack:** Used for smoothing a rise in the gain applied for Limiter. 0.1ms to 10ms logarithmic.
+
+## Third knob row
+**Expansion:** Ratio of expander. From off to 1:4.
+
+**Compression:** Ratio of compressor. For example setting of 8:1 means that 5dB above compressor threshold, gain is lowered down to 5/8=0.625dB above the threshold. From off to 10:1.
+
+**Knee:** Used to soften thresholds between Unity domain and compression/expansion. Goes linear from hard knee to 10dB width, centered around the threshold.
+
+## Fourth knob row
+**Out gain:** aka. make-up gain. To compensate for reduced gain this can be dialed up for greater output gain. Exponential from 0dB to +20dB.
+
+## Input thresholds
+From left to right: Noise-gate, expander, compressor and limiter. When something is plugged in a jack here, the corresponding threshold knob is ignored. An input of 5V means a setting of 0dB.
+
+## Signal input/outputs
+Left and right inputs and outputs. Gain is applied equally to the signals.
+
+Output is saturated to 12V, the non-linear region starts around 5V.
+
+## Lights
+From left to right: Noise-gate, expander, unity, compressor and limiter.
+
+When two is lit up simultaneously it means its in the soft knee region.
+
+Note that these domain can switch much faster than the refresh rate of the lights, so even if a light appear off, do not rely on it not being in use.
+
+## Priorities
+The limiter has highest priority. Then comes noisegate, expander and compressor last.
+
+This means that if you for example dial noisegate threshold higher than expander (and its knee), the expander will never go into effect.
+
+## Notes
+Between Expander and Compressor thresholds, signal gain is unity (unchanged).
+
+To disable noisegate just dial its threshold fully counter-clockwise, -70dB is 0.005V which is effectively off.
+
+To disable limiter just dial its threshold fully clockwise, +7.5dB is around 12V meaning effectively off.
+
+Therefore all threshold knobs have same min/max settings, to ease comparing their settings visually. Does not mean it makes sence to put compressor threshold at -50dB.
+
+## Noise
+Noise can for example be introduced if the module oscillate the signal gain so fast it can produce unwanted new frequencies.
+If the module introduces noise (most common when Average is dialed very low), try one or several of these options depending on the cause:
+* Dial average up a bit
+* Dial attack, l.attack or release up.
+* Dial noisegate threshold down
+* Dial limiter up
+* Dial ratios counter-clockwise
