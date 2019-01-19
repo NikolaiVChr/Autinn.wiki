@@ -10,9 +10,9 @@ These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal 
 
 **Noisegate:** Below this RMS detection, gain is cut off.
 
-**Expander:** Below this RMS detection, gain is lowered according to set expansion. This will increase the sound dynamics. If knee is enabled the transition to unity is smoother.
+**Expander:** Below this RMS detection, gain is lowered according to set expansion. This will increase the sound dynamics. If soft knee is enabled the transition to unity is smoother.
 
-**Compressor:** Above this RMS detection threshold, the gain is reduced. This will decrease the sound dynamics. If knee is enabled the transition from unity is smoother.
+**Compressor:** Above this RMS detection threshold, the gain is reduced. This will decrease the sound dynamics. If soft knee is enabled the transition from unity is smoother.
 
 **Limiter:** Above this peak detection, gain will be lowered.
 
@@ -30,7 +30,7 @@ These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal 
 
 **Compression:** Ratio of compressor. For example setting of 8:1 means that 5dB above compressor threshold, gain is lowered down to 5/8=0.625dB above the threshold. From off to 10:1.
 
-**Knee:** Used to soften thresholds between Unity domain and compression/expansion. Goes linear from hard knee to 10dB width, centered around the threshold.
+**Knee:** Used to soften thresholds between Unity domain and compression/expansion. Goes linear from hard knee to 10dB width soft knee, centered around the thresholds.
 
 ## Fourth knob row
 **Out gain:** aka. make-up gain. To compensate for reduced gain this can be dialed up for greater output gain. Exponential from 0dB to +20dB.
