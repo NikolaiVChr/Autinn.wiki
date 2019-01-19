@@ -60,7 +60,7 @@ To disable noisegate just dial its threshold fully counter-clockwise, -70dB is 0
 
 To disable limiter just dial its threshold fully clockwise, +7.5dB is around 12V meaning effectively off.
 
-Therefore all threshold knobs have same min/max settings, to ease comparing their settings visually. Does not mean it makes sence to put compressor threshold at -50dB.
+All threshold knobs have same min/max settings, to ease comparing their settings visually. Does not mean it makes sence to put compressor threshold at -50dB.
 
 If you want more precise control of the threshold knobs, I can recommend using Alikins Hovered Value module. It will make the knobs have tooltips. Btw. tooltips will be an integrated feature in the module once Rack 1.0 comes.
 
