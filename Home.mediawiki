@@ -10,7 +10,7 @@ Currently at version 0.6.9
 
 [[Bass|Bass - A bass/acid synth module]]
 
-[[Zod|A dynamic range manipulator]]
+[[Dynamic range manipulator|Zod - A dynamic range manipulator]]
 
 [[Oscillators|Oscillators]]
 
