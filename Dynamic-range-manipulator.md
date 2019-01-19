@@ -1,5 +1,3 @@
-Work in progress, coming soon to VCV..
-
 ![Autinn Zod](https://i.postimg.cc/NGT2CJXv/Autinn-Zod.png)
 
 # Zod - Dynamic range manipulator module
