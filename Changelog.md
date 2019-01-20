@@ -2,6 +2,7 @@
 0.6.10
 * Mera: Added CV input
 * Zod: Added dynamic range manipulator module.
+
 0.6.9
 * Rack minimum version 0.6.2b now required for several modules.
 * Increased knob and CV octave ranges on the oscillators. (shouldn't affect old patches)
