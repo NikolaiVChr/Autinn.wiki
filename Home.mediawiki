@@ -1,8 +1,8 @@
 =Autinn VCV Rack plug-in=
 
-Currently at version 0.6.10
+Currently at version 0.6.11
 
-[[https://i.postimg.cc/DwdqPNbM/autinn-0-6-9.png|The Autinn plug-in modules]]
+[[https://i.postimg.cc/tgZFtrBc/image.png|The Autinn plug-in modules]]
 
 ==Manual==
 
