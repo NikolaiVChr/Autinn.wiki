@@ -16,6 +16,6 @@ Use pre in/out into another module, then from that module use post in/out.
 
 Suggested usage: For non-linear DSP modules without drive or with too limited drive.
 
-![Autinn Mera](https://s19.postimg.cc/4rtna8fvn/mera_b.png)
+![Autinn Mera](https://i.postimg.cc/ZKb3DYfp/Autinn-Mera-CV.png)
 
 No clipping.
