@@ -1,4 +1,9 @@
 ## Changelog
+0.6.11
+* Zod: Added sidechain inputs.
+* Zod: Added VU meters.
+* Small graphical changes to knobs and ports.
+
 0.6.10
 * Mera: Added CV input
 * Zod: Added dynamic range manipulator module.
