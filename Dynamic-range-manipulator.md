@@ -1,4 +1,4 @@
-![Autinn Zod](https://i.postimg.cc/NGT2CJXv/Autinn-Zod.png)
+![Autinn Zod](https://i.postimg.cc/sgv8G34p/Autinn-Zod3.png)
 
 # Zod - Dynamic range manipulator module
 A combined Compressor, Expander, Limiter, and Noise-gate.
@@ -48,10 +48,18 @@ When two is lit up simultaneously it means its in the soft knee region.
 
 Note that these domain can switch much faster than the refresh rate of the lights, so even if a light appear off, do not rely on it not being in use.
 
+The VU meters is left the input and right the final output (after out-gain is applied).
+
 ## Priorities
 The limiter has highest priority. Then comes noisegate, expander and compressor last.
 
 This means that if you for example dial noisegate threshold higher than expander (and its knee), the expander will never go into effect.
+
+## Sidechain
+
+When anything is plugged into one or both sidechain inputs, that will be used as the sole RMS/peak detection source for the module.
+
+It is often employed for using the compressor for ducking. Or for for sending in a copy of the main input signal, but having been through a subtractive EQ first, for example to reduce low frequencies.
 
 ## Notes
 Between Expander and Compressor thresholds, signal gain is unity (unchanged).
