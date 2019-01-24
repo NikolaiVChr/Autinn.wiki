@@ -4,7 +4,7 @@ A low-pass filter emulating a 4-pole transistor ladder.
 
 ![Autinn Flora](https://s19.postimg.cc/r85xrfo1f/flora_b.png)
 
-It attenuate around 24dB/octave.
+It attenuate 24dB/octave.
 
 It tries to recreate the classic warm sound of the original analog transistor-ladder filter.
 
