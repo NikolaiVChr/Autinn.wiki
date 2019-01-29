@@ -1,4 +1,4 @@
-![Autinn Zod](https://i.postimg.cc/sgv8G34p/Autinn-Zod3.png)
+![Autinn Zod](https://i.postimg.cc/66DWfJ3k/image.png)
 
 # Zod - Dynamic range manipulator module
 A combined Compressor, Expander, Limiter, and Noise-gate.
