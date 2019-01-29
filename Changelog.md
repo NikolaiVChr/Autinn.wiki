@@ -3,6 +3,7 @@
 * Aura: Removed from plugin.
 * Flora: Removed passband gain compensation.
 * Flora: Added option to select x4 oversample in context menu. (as x2 can at high resonance with high cutoff produce some alias)
+* Flora: Adjusted the resonance power to be more equal across cutoff frequencies.
 * Flora: Increased amount of drive the drive knob can turn to.
 * Flora: Added auto-level option in context menu. Can compensate out gain for low or high drive settings.
 * Bass: Resonance knob can now be turned up to more power.
