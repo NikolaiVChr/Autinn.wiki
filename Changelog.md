@@ -1,4 +1,13 @@
 ## Changelog
+0.6.12
+* Flora: Removed passband gain compensation.
+* Flora: Added option to select x4 oversample in context menu. (as x2 can at high resonance with high cutoff produce some alias)
+* Flora: Increased amount of drive the drive knob can turn to.
+* Flora: Added auto-level option in context menu. Can compensate out gain for low or high drive settings.
+* Bass: Resonance knob can now be turned up to more power.
+* Some internal changes to some module algorithms.
+* Modules graphics text is now capitalized.
+
 0.6.11
 * Zod: Added sidechain inputs.
 * Zod: Added VU meters.
