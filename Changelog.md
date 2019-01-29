@@ -1,5 +1,6 @@
 ## Changelog
 0.6.12
+* Aura: Removed from plugin.
 * Flora: Removed passband gain compensation.
 * Flora: Added option to select x4 oversample in context menu. (as x2 can at high resonance with high cutoff produce some alias)
 * Flora: Increased amount of drive the drive knob can turn to.
