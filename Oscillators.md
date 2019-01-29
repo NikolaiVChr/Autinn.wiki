@@ -2,7 +2,7 @@
 
 Oscillator. Control the fundamental and its harmonics amplitudes with the sliders.
 
-![Autinn Jette](https://s19.postimg.cc/l2tr6k7sz/jette_b.png)
+![Autinn Jette](https://i.postimg.cc/mgST4Pw4/image.png)
 
 The button selects waveform.
 
@@ -12,7 +12,7 @@ Its possible to get output above -8V to 8V, depending on slider settings. At max
 
 A special saw oscillator. Goes well with [[Bass]] module.
 
-![Autinn Saw](https://s19.postimg.cc/5u3tsstk3/saw_b.png)
+![Autinn Saw](https://i.postimg.cc/N0MvwpF8/image.png)
 
 Approx. +-5V output.
 
@@ -20,7 +20,7 @@ Approx. +-5V output.
 
 A special square oscillator. Goes well with [[Bass]] module.
 
-![Autinn Square](https://s19.postimg.cc/qr01xh70j/square_b.png)
+![Autinn Square](https://i.postimg.cc/XYn0sV0z/image.png)
 
 Approx. +-5V output.
 
@@ -28,7 +28,7 @@ Approx. +-5V output.
 
 Oscillator with a frequency knob and a CV in.
 
-![Autinn Oxcart](https://s19.postimg.cc/5hcfmlo4z/oxcart_b.png)
+![Autinn Oxcart](https://i.postimg.cc/Z5jzg1bK/image.png)
 
 It is a very aggresive sound.
 
@@ -40,5 +40,5 @@ An oscillator with a very rounded waveform.
 
 Approx. +-5V output.
 
-![Autinn Sjip](https://s19.postimg.cc/4rtna9igj/sjip_b.png)
+![Autinn Sjip](https://i.postimg.cc/nc4JKXNm/image.png)
 
