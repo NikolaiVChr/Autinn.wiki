@@ -1,4 +1,9 @@
 ## Changelog
+1.0.0
+* Plugin made compatible with Rack 1.1.1
+* Amp module now support polyphonic cables.
+* Added custom units and scaling to context menu on many knobs.
+
 0.6.12
 * Aura: Removed from plugin.
 * Flora: Removed passband gain compensation.
