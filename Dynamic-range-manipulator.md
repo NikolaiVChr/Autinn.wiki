@@ -53,7 +53,7 @@ The VU meters is left the input and right the final output (after out-gain is ap
 ## Priorities
 The limiter has highest priority. Then comes noisegate, expander and compressor last.
 
-This means that if you for example dial expander threshold higher than expander (and its knee), the expander will never go into effect.
+This means that if you for example dial noisegate threshold higher than expander (and its knee), the expander will never go into effect.
 
 ## Sidechain
 
