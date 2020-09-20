@@ -4,7 +4,7 @@ A bass synth emulating a classic hardware synth.
 
 [[https://i.postimg.cc/g2pG1V34/image.png|Autinn Bass]]
 
-Send the tone into OSC input. Send the note gate/trigger into GATE input, and click the white button to select gate or trigger. Send accent gate into ACCENT input, it should be either on or off. Changing accent gate in middle of a note wont affect anything.
+Send the audio tone into OSC input. Send the note gate/trigger into GATE input, and click the white button to select gate or trigger. Send accent gate into ACCENT input, it should be either on or off. Changing accent gate in middle of a note wont affect anything.
 
 Use accent knob to adjust how much accented notes are emphasized (higher volume and higher pitch if in fast succesion).
 
