@@ -22,7 +22,7 @@ Currently at version 1.0.0
 
 ==Download==
 
-Subscribe to the plugin on the VCV plug-in page: [https://vcvrack.com/plugins.html link]
+Subscribe to the plugin on the VCV plug-in page: [https://library.vcvrack.com/Autinn link]
 
 ==Feedback, bugs and suggestions==
 
