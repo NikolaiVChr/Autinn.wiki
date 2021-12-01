@@ -64,6 +64,8 @@ No clipping.
 
 ## Vxy
 
+DEPRECATED MODULE per v2.0.0
+
 This simulates a x-y coordinate field. Imagine the current point having a velocity vector that is turning with some random speed. That will move the point around in the field. When it hit a boundary (+-5V) it will stay there until the velocity vector directs it away from the boundary again. For this reason the outputs tend to spend around half their time at the extremes.
 
 The speed knob sets the speed the point is moving with.
