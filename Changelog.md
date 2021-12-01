@@ -1,4 +1,16 @@
 ## Changelog
+2.0.0
+* Plugin released as open-source.
+* Plugin made compatible with Rack 2.0.0
+* Select ports have had tooltips added.
+* Some modules now support bypass option.
+* Lights have had added tooltips.
+* Bass module now has context menu option to enable x4 oversampling.
+* Bass module filter sweep envelope now goes 31% of ENVMOD below the cutoff setting if allowed to decay long enough.
+* Bass module filter cutoff envelope now stacks even higher when fast accented notes in succession is played.
+* Bass module has had reworked amplifier envelope for accented notes.
+* Deprecated the Vxy module.
+
 1.0.0
 * Plugin made compatible with Rack 1.1.1
 * Amp module now support polyphonic cables.
