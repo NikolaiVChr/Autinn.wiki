@@ -70,8 +70,6 @@ To disable limiter just dial its threshold fully clockwise, +7.5dB is around 12V
 
 All threshold knobs have same min/max settings, to ease comparing their settings visually.
 
-If you want more precise control of the threshold knobs, I can recommend using Alikins Hovered Value module. It will make the knobs have tooltips. Btw. tooltips will be an integrated feature in the module once Rack v1.0 comes.
-
 ## Noise
 Noise can for example be introduced if the module oscillate the signal gain so fast it can produce unwanted new frequencies.
 If the module introduces noise (most common when Average knob is dialed very low), try one or several of these options depending on the cause:
