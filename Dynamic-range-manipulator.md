@@ -34,7 +34,7 @@ These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal 
 **Out gain:** aka. make-up gain. To compensate for reduced gain this can be dialed up for greater output gain. Exponential from 0dB to +20dB.
 
 ## Input thresholds
-From left to right: Noise-gate, expander, compressor and limiter. When something is plugged in a jack here, the corresponding threshold knob is ignored. An input of 5V means a setting of 0dB. Note only the magnitude is used, so putting in -4.5V will be seen as +4.5V.
+From left to right: Noise-gate, expander, compressor and limiter. When something is plugged in a jack here, the corresponding threshold knob is ignored. An input of 5V means a setting of 0dB, 10V means 6dB, 0.00158 is around -70dB. Note only the magnitude is used, so putting in -4.5V will be seen as +4.5V.
 
 ## Signal input/outputs
 Left and right inputs and outputs. Gain is applied equally to the signals.
