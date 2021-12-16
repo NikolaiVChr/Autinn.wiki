@@ -54,13 +54,19 @@ The knob and CV determines which voltage the switch from top to bottom will take
 
 Vibrato effect with optional Flanger.
 
-The vibrato is not only modulation of volume or pitch, its delay based.
+The vibrato is not only modulation of volume or pitch, it's true delay based vibrato.
 
 ![Autinn Vibrato](https://i.postimg.cc/5tNb2f7C/image.png)
 
 No clipping.
 
+## Aura
 
+_This module has been removed from the plugin_
+
+## Rails
+
+_This module has been removed from the plugin_
 
 ## Vxy
 
@@ -75,11 +81,3 @@ Suggested usage: For modulating other modules CV inputs in a smooth semi-random 
 +-5V output.
 
 ![Autinn Vxy](https://i.postimg.cc/W1z5NKm4/image.png)
-
-## Aura
-
-_This module has been removed from the plugin_
-
-## Rails
-
-_This module has been removed from the plugin_
