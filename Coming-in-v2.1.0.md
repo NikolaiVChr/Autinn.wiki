@@ -44,18 +44,18 @@ Muting will mute a channels output plus its feed into FX A and/or FX B.
 
 ## Fil
 
-Overdrive effect.
+Overdrive effect. Context menu offers x2, x4 and x8 oversampling.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287383-693138ec-5818-4cef-9bce-94f5a9e1a6fa.png)
 
 ## Nap
 
-Distortion effect.
+Distortion effect. Context menu offers x2 and x4 oversampling.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287441-42f89aa6-ab66-4294-9e3f-f4b8a2c748ad.png)
 
 ## Imp
 
-Just a simple equalizer.
+Triple band equalizer.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287313-425aeebe-ed1c-42b5-a818-3ab6c1636a78.png)
