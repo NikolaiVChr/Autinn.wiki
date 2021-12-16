@@ -8,7 +8,11 @@ The melody is not fully random, it follows some constraints borrowed from classi
 
 Manipulating the setting knobs/CVs does nothing until generate is triggered. When a knobs CV input is connected the knob will move according to the +/5V CV input, so its either use CV or knob.
 
-The tooltips on the knobs should be self-explanatory. (I hope)
+The expression knob goes smoothly from 40% (staccatissimo) to almost 100% (legato) of clock cycle note duration.
+
+The output notes can wary in duration. If we define for example the input clock to be 16th notes, then it might output 16th, 8th and dotted 8ths.
+
+The tooltips on the rest of knobs should be self-explanatory. (I hope)
 
 ![image](https://user-images.githubusercontent.com/3764194/146287074-48389ca7-a4c6-43b4-a517-ff90bbd6d0c0.png)
 
