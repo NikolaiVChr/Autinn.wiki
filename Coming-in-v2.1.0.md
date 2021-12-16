@@ -1,0 +1,61 @@
+# Modules coming soon in v2.1.0
+
+## Fluencerator
+
+When you press the generate button or trigger it by CV, it will generate a randomized melody phrase, that will start playing when current phrase ends.
+
+The melody is not fully random, it follows some constraints borrowed from classical music theory to make the melody sound more pleasing to the ear.
+
+Manipulating the setting knobs/CVs does nothing until generate is triggered.
+
+The tooltips on the knobs should be self-explanatory. (I hope)
+
+![image](https://user-images.githubusercontent.com/3764194/146287074-48389ca7-a4c6-43b4-a517-ff90bbd6d0c0.png)
+
+## Rebel
+
+Will output a polyphonic chord from a single note.
+
+It is by design not limited to diatonic chords, and there is no way to force it into that.
+
+Trigger the 'NEW' CV to switch chord, it will choose a random one of its 14 chords.
+
+The polyphonic 'GATE' output will indicate with either 0V or 10V if an output poly channel outputs is part of the chord. For example a power chord with only two notes will only use the 1st and 2nd channel, so this gates output will be (10V, 10V, 0V, 0V).
+
+The output will include the inputted root note in 1st poly channel.
+
+![image](https://user-images.githubusercontent.com/3764194/146287184-339ae601-5e80-4c39-9b50-328c59271fd9.png)
+
+## Non
+
+Non is a limiter, see documentation for Zod to understand how to use it.
+
+It you get get crackling at heavy limiting with short attack and release, I recommend putting the input signal into sidechain inputs also, but EQed to remove low (and maybe mid) frequencies.
+
+![image](https://user-images.githubusercontent.com/3764194/146287139-ee074bef-d70a-40a0-9b83-770e96374b09.png)
+
+## 6 Channel Mixer
+
+The buttons toggle between NORMAL, MUTE, SOLO. Hope the rest is self-explanatory.
+
+Muting will mute a channels output plus its feed into FX A and/or FX B.
+
+![image](https://user-images.githubusercontent.com/3764194/146287344-713391d4-5aa2-49e4-9564-22241732d72f.png)
+
+## Fil
+
+Overdrive effect.
+
+![image](https://user-images.githubusercontent.com/3764194/146287383-693138ec-5818-4cef-9bce-94f5a9e1a6fa.png)
+
+## Nap
+
+Distortion effect.
+
+![image](https://user-images.githubusercontent.com/3764194/146287441-42f89aa6-ab66-4294-9e3f-f4b8a2c748ad.png)
+
+## Imp
+
+Just a simple equalizer.
+
+![image](https://user-images.githubusercontent.com/3764194/146287313-425aeebe-ed1c-42b5-a818-3ab6c1636a78.png)
