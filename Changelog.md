@@ -1,4 +1,20 @@
 ## Changelog
+2.1.0 (not released yet)
+* Tooltips on more ports.
+* Bass: Gate/Trigger button now works also when nothing is connected to output port.
+* Imp: Simple EQ.
+* Mixer6: A 6-channel mixer with no CV.
+* Zod: VuMeters now take less CPU time.
+* Zod: Made threshold knobs move when CV is connected.
+* Non: Limiter
+* DC: Lower the sampling time for processing the AC.
+* Slightly prettier screws
+* Fil: Overdrive module.
+* Nap: Distortion module.
+* Made knobs a bit darker.
+* Fluencerator: Random melody sequencer that use some rules from classical music theory to make it sound pleasant to the ear.
+* Rebel: A note to chord expander. A rebellion against diatonic chords.
+
 2.0.0
 * Plugin released as open-source.
 * Plugin made compatible with Rack 2.0.0
