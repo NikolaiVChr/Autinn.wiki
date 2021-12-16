@@ -6,7 +6,7 @@ When you press the generate button or trigger it by CV, it will generate a rando
 
 The melody is not fully random, it follows some constraints borrowed from classical music theory to make the melody sound more pleasing to the ear.
 
-Manipulating the setting knobs/CVs does nothing until generate is triggered.
+Manipulating the setting knobs/CVs does nothing until generate is triggered. When a knobs CV input is connected the knob will move according to the +/5V CV input, so its either use CV or knob.
 
 The tooltips on the knobs should be self-explanatory. (I hope)
 
