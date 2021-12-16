@@ -30,7 +30,7 @@ The output will include the inputted root note in 1st poly channel.
 
 Non is a limiter, see documentation for Zod to understand how to use it.
 
-It you get get crackling at heavy limiting with short attack and release, I recommend putting the input signal into sidechain inputs also, but EQed to remove low (and maybe mid) frequencies.
+It you get get crackling at heavy limiting with shortish attack and release, I recommend putting the input signal into sidechain inputs also, but EQed to remove low (and maybe mid) frequencies.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287139-ee074bef-d70a-40a0-9b83-770e96374b09.png)
 
@@ -44,13 +44,13 @@ Muting will mute a channels output plus its feed into FX A and/or FX B.
 
 ## Fil
 
-Overdrive effect. Context menu offers x2, x4 and x8 oversampling.
+Overdrive effect (Schetzen Formula). Context menu offers x2, x4 and x8 oversampling.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287383-693138ec-5818-4cef-9bce-94f5a9e1a6fa.png)
 
 ## Nap
 
-Distortion effect. Context menu offers x2 and x4 oversampling.
+Distortion effect (A. Jilkin Formula). Context menu offers x2 and x4 oversampling.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287441-42f89aa6-ab66-4294-9e3f-f4b8a2c748ad.png)
 
