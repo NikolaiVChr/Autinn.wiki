@@ -12,6 +12,8 @@ The expression knob goes smoothly from 40% (staccatissimo) to almost 100% (legat
 
 The output notes can wary in duration. If we define for example the input clock to be 16th notes, then it might output 16th, 8th and dotted 8ths.
 
+The octave range it outputs cannot be changed, but if you need it higher or lower just add a VCV Octave module after it.
+
 The tooltips on the rest of knobs should be self-explanatory. (I hope)
 
 ![image](https://user-images.githubusercontent.com/3764194/146287074-48389ca7-a4c6-43b4-a517-ff90bbd6d0c0.png)
