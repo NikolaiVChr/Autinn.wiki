@@ -14,7 +14,7 @@ Currently at version 2.0.0
 
 [[Oscillators|Oscillators]]
 
-[[VCAs and Mixers|VCAs]]
+[[VCAs and Mixers|VCAs and Mixers]]
 
 [[Misc|Effects and utils]]
 
