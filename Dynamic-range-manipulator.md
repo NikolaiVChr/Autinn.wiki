@@ -79,7 +79,7 @@ If the module introduces noise (most common when Average knob is dialed very low
 * Dial limiter up
 * Dial ratios counter-clockwise
 
-## Non
+# Non
 
 Non is a limiter, see documentation for Zod to understand how to use it.
 
