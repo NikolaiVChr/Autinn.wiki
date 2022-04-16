@@ -8,6 +8,14 @@ Max 6dB amplification. Middle setting of knob is 0dB.
 
 No clipping. Supports polyphonic cables.
 
+## 6 Channel Mixer
+
+The buttons toggle between NORMAL, MUTE, SOLO. Hope the rest is self-explanatory.
+
+Muting will mute a channels output plus its feed into FX A and/or FX B.
+
+![image](https://user-images.githubusercontent.com/3764194/146287344-713391d4-5aa2-49e4-9564-22241732d72f.png)
+
 ## Mera
 
 Module that amplifies/attenuates before some other module, then after the module it applies the opposite gain.
