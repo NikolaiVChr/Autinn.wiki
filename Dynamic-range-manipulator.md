@@ -78,3 +78,11 @@ If the module introduces noise (most common when Average knob is dialed very low
 * Dial noisegate threshold down
 * Dial limiter up
 * Dial ratios counter-clockwise
+
+## Non
+
+Non is a limiter, see documentation for Zod to understand how to use it.
+
+If you get crackling at heavy limiting with shortish attack and release, I recommend putting the input signal into sidechain inputs also, but EQed to remove low (and maybe mid) frequencies.
+
+![image](https://user-images.githubusercontent.com/3764194/146287139-ee074bef-d70a-40a0-9b83-770e96374b09.png)
