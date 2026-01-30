@@ -1,5 +1,5 @@
 ## Changelog
-2.1.0 (not released yet)
+2.1.0
 * Tooltips on more ports.
 * Bass: Gate/Trigger button now works also when nothing is connected to output port.
 * Imp: Simple EQ.
