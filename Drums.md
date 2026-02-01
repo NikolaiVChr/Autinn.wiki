@@ -1,5 +1,7 @@
-== Stomp ==
+**Stomp**
+
 Bass drum
 
-== Punch ==
+**Punch**
+
 Snare drum
