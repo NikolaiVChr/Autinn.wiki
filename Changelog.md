@@ -19,8 +19,8 @@
 * Rebel: Fixed trigger was broken.
 * Bass: Clamp to 12V in case resonance goes nuts.
 * Fil: NaN protection.
-* Zod: Added 4x Oversampling. Fixed Limiter Overshoot. Fixed Gain Staging: Now accounts for Makeup Gain to prevent clipping. Removed Hysteresis and simplified. Fixed VU Meter to use correct 5V reference. Replaced non-linear output saturation with hard safety clamp.
-* Non: Added 4x Oversampling. Fixed Limiter Overshoot: switched to Feed-Forward topology with instant attack. Replaced queue with static Ring Buffer. Fixed Gain Staging: Limiter now accounts for Makeup Gain to prevent clipping. Removed Hysteresis and simplified. Fixed VU Meter to use correct 5V reference. Replaced non-linear output saturation with hard safety clamp.
+* Zod: Added 4x Oversampling. Fixed Gain Staging: Now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
+* Non: Added 4x Oversampling. Fixed Limiter Overshoot: switched to Feed-Forward topology with instant attack. Replaced queue with static Ring Buffer. Fixed Gain Staging: Limiter now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
 * Nap: Polyphony.
 * Fil: Made it sound better.
 * Fluencerator: Divide by zero protection. Fix polyphony output. Prevent race condition if json saves phrase at same time it being updated.
