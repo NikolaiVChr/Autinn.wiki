@@ -14,6 +14,8 @@ Currently at version 2.0.0
 
 [[Dynamic range manipulators]]
 
+[[Drums|Drums]]
+
 [[Oscillators|Oscillators]]
 
 [[VCAs and Mixers|VCAs and Mixers]]
