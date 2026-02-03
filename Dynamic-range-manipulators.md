@@ -4,7 +4,7 @@
 A combined Compressor, Expander, Limiter, and Noise-gate.
 
 ## Top knob row - Thresholds
-These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal are summed before RMS/peak detection.
+These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Except limiter, its lower limit is -15dB. Note stereo signal are summed before RMS/peak detection.
 
 **Noisegate:** Below this RMS detection, signal gets silenced.
 
@@ -21,7 +21,7 @@ These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Note stereo signal 
 
 **Release:** Used for smoothing a fall in the gain applied by Expander, Unity, Compressor and Limiter. From 1ms to 5s logarithmic.
 
-**L.attack:** Used for smoothing a rise in the gain applied by Limiter. 0.1ms to 10ms logarithmic.
+**L.attack:** Used for smoothing a rise in the gain applied by Limiter. 0.1ms to 2ms logarithmic.
 
 ## Third knob row
 **Expansion:** Ratio of expander. From off to 1:4.
@@ -39,8 +39,6 @@ From left to right: Noise-gate, expander, compressor and limiter. When something
 ## Signal input/outputs
 Left and right inputs and outputs. Gain is applied equally to the signals.
 
-Output is saturated to 12V, the non-linear region starts around 5V.
-
 ## Lights
 From left to right: Noise-gate, expander, unity, compressor and limiter in use.
 
@@ -51,7 +49,7 @@ Note that these domains can switch much faster than the refresh rate of the ligh
 The VU meters is left the input and right the final output (after out-gain is applied).
 
 ## Priorities
-The limiter has highest priority. Then comes noisegate, expander and compressor last.
+The noisegate has highest priority. Then comes limiter, expander and compressor last.
 
 This means that if you for example dial noisegate threshold higher than expander (and its knee), the expander will never go into effect.
 
@@ -64,7 +62,7 @@ It is often employed for using the compressor for ducking. Or for sending in a c
 ## Notes
 Between Expander and Compressor thresholds, signal gain is unity (unchanged) except in the knee regions.
 
-To disable noisegate just dial its threshold fully counter-clockwise, -70dB is 0.005V which is effectively off.
+To disable noisegate just dial its threshold fully counter-clockwise, -70dB is off.
 
 To disable limiter just dial its threshold fully clockwise, +7.5dB is around 12V meaning effectively off.
 
