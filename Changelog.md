@@ -10,7 +10,6 @@
 * Zod: Fix static noise from noisegate.
 * Zod and Non: 15 ms lookahead. Noisegate highest priority in static curve in Zod.
 * Zod and Non: Decoupled lookahead buffer from RMS average time.
-* Zod and Non: Revert removal of hysteresis, VU meters and Non now again limits same way as Zod.
 * Deadband: Polyphonic
 * DC: Polyphonic
 * Conv: Polyphonic
