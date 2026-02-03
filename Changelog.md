@@ -3,8 +3,8 @@
 * Coil spring reverb module.
 * Stomp and Punch drum modules.
 * Fluencerator: Added chromatic scale
-- Vxy: Awoken from the dead. This module is again available in an improved version.
-- Mixer6: Sum a lines poly signals smarter.
+* Vxy: Awoken from the dead. This module is again available in an improved version.
+* Mixer6: Sum a lines poly signals smarter.
 * Mixer6: Handle polyphony in FX return and when only left or right is plugged in.
 * Zod: Rectify stereo before summing and detecting its signal.
 * Zod: Fix static noise from noisegate.
