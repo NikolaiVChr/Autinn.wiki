@@ -78,19 +78,9 @@ The vibrato is not only modulation of volume or pitch, it's true delay based vib
 
 No clipping.
 
-## Aura
-
-_This module has been removed from the plugin_
-
-## Rails
-
-_This module has been removed from the plugin_
-
 ## Vxy
 
-DEPRECATED MODULE per v2.0.0
-
-This simulates a x-y coordinate field. Imagine the current point having a velocity vector that is turning with some random speed. That will move the point around in the field. When it hit a boundary (+-5V) it will stay there until the velocity vector directs it away from the boundary again. For this reason the outputs tend to spend around half their time at the extremes.
+This simulates a x-y coordinate field. Imagine the current point having a velocity vector that is turning with some random speed. That will move the point around in the field. When it hit a boundary (+-5V) it will bounce.
 
 The speed knob sets the speed the point is moving with.
 
@@ -99,3 +89,11 @@ Suggested usage: For modulating other modules CV inputs in a smooth semi-random 
 +-5V output.
 
 ![Autinn Vxy](https://i.postimg.cc/W1z5NKm4/image.png)
+
+## Aura
+
+_This module has been removed from the plugin_
+
+## Rails
+
+_This module has been removed from the plugin_
