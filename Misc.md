@@ -1,4 +1,14 @@
 # Effects and utils
+## Coil
+
+A spring reverb.
+
+Drive: Input amp.
+Reflection: How much energy is lost when vibration hit either end of the spring. 1.0 means no energy is lost, and 1.2 mean it defies physics and gain energy.
+Tension: How much the spring is stretched out.
+Inertia: How heavy/big the spring is.
+Damp: Dampen the high freq. noisy oscillations by turning this down.
+
 ## Fil
 
 Overdrive effect (Schetzen Formula). Context menu offers x2, x4 and x8 oversampling.
