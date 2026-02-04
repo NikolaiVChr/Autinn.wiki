@@ -1,5 +1,5 @@
 ## Changelog
-2.6.0
+2.6.5
 * Coil spring reverb module.
 * Stomp and Punch drum modules.
 * Fluencerator: Added chromatic scale
