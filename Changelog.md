@@ -1,7 +1,8 @@
 ## Changelog
-2.6.5
+2.6.7
 * Coil spring reverb module.
 * Stomp and Punch drum modules.
+* Rad. A Geiger-counter.
 * Fluencerator: Added chromatic scale
 * Vxy: Awoken from the dead. This module is again available in an improved version.
 * Polyphonic support added: Deadband, DC, Conv, Imp, Mixer6 (inputs only), Vibrato, Nap, Fluencerator, Square, Saw, Oxcart, Jette, Digi, Vxy and Fil.
