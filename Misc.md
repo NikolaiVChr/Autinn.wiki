@@ -12,6 +12,12 @@ A spring reverb.
 
 - Context menu: Number of coils can be adjusted. Note that it uses more CPU with more coils.
 
+## Rad
+
+A Geiger-counter. From 0.02 to 50 milliroentgen.
+
+Has trigger for manual detection and CV for radiation level.
+
 ## Fil
 
 Overdrive effect (Schetzen Formula). Context menu offers x2, x4 and x8 oversampling.
