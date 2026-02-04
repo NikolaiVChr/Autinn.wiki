@@ -4,47 +4,34 @@
 * Stomp and Punch drum modules.
 * Fluencerator: Added chromatic scale
 * Vxy: Awoken from the dead. This module is again available in an improved version.
-* Mixer6: Sum a lines poly signals smarter.
+* Polyphonic support added: Deadband, DC, Conv, Imp, Mixer6 (inputs only), Vibrato, Nap, Fluencerator, Square, Saw, Oxcart, Jette, Digi, Vxy and Fil.
+* Lots of CPU usage optimizations.
+* Mixer6: Sum the line's poly signals smarter.
 * Mixer6: Handle polyphony in FX return and when only left or right is plugged in.
 * Zod: Rectify stereo before summing and detecting its signal.
 * Zod: Fix static noise from noisegate.
 * Zod and Non: 15 ms lookahead. Noisegate highest priority in static curve in Zod.
 * Zod and Non: Decoupled lookahead buffer from RMS average time.
-* Deadband: Polyphonic
-* DC: Polyphonic
-* Conv: Polyphonic
-* Imp: Polyphony.
-* Mixer6: Polyphonic.
-* Square: Sampled LUT for faster access.
-* Rebel: Less cpu usage on lights.
 * Digi: Simplified.
 * DC: Much more simple and sturdy.
-* Vibrato: Less CPU usage.
-* Saw: Less CPU usage.
 * Mixer6: Better filtering.
-* Jette: Use less CPU.
-* Vibrato: Use ringbuffer instead of array. Smooth width knob input. Polyphony.
+* Vibrato: Use ringbuffer instead of array. Smooth width knob input.
 * Rebel: Fixed trigger was broken.
 * Bass: Clamp to 12V in case resonance goes nuts.
 * Fil: NaN protection.
 * Zod: Added 4x Oversampling. Fixed Gain Staging: Now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
 * Non: Added 4x Oversampling. Fixed Limiter Overshoot: switched to Feed-Forward topology with instant attack. Replaced queue with static Ring Buffer. Fixed Gain Staging: Limiter now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
-* Nap: Polyphony.
 * Fil: Made it sound better.
-* Fluencerator: Divide by zero protection. Fix polyphony output. Prevent race condition if json saves phrase at same time it being updated.
+* Fluencerator: Divide by zero protection. Prevent race condition if json saves phrase at same time it being updated.
 * Mixer6: Make sure filters run all the time even if their outputs are not used.
 * Bass: If accent arrive slightly late, restart the note as accent.
 * Amp: Remove SIMD optimization it was flawed.
-* Bass: Minor optimization.
 * Zod: Use ring buffer instead of queue.
-* Square, Saw and Fil: Polyphony.
-* Flora: Some optimizations. Better handling of NaN.
-* Fluencerator: Polyphony support. Clock input decides number of voices.
+* Flora: Better handling of NaN.
+* Fluencerator: Clock input decides number of voices.
 * Rebel: Use VCV Racks random generator to avoid freezes.
 * Bass: Better protection against NaN in filter.
 * Fluencerator: Fixed some memory issues, that could cause popping.
-* Jette: Polyphony support
-* Oxcart: Polyphony support
 * Disee: Stop allocating inside process loop
 * Deadband: Width of zero now mean bypass
 
