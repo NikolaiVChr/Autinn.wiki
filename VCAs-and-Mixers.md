@@ -14,6 +14,8 @@ The buttons toggle between NORMAL, MUTE, SOLO. Hope the rest is self-explanatory
 
 Muting will mute a channels output plus its feed into FX A and/or FX B.
 
+The context menu has 'Auto scale main out'. This will scale the main out down a bit, depending on number of active lines.
+
 ![image](https://user-images.githubusercontent.com/3764194/146287344-713391d4-5aa2-49e4-9564-22241732d72f.png)
 
 ## Mera
