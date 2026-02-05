@@ -6,6 +6,7 @@
 * Fluencerator: Added chromatic scale
 * Vxy: Awoken from the dead. This module is again available in an improved version.
 * Polyphonic support added: Deadband, DC, Conv, Imp, Mixer6 (inputs only), Vibrato, Nap, Fluencerator, Square, Saw, Oxcart, Jette, Digi, Vxy and Fil.
+* Added context menu to Mixer6.
 * Lots of CPU usage optimizations.
 * Mixer6: Sum the line's poly signals smarter.
 * Mixer6: Handle polyphony in FX return and when only left or right is plugged in.
