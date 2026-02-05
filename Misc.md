@@ -12,11 +12,15 @@ A spring reverb.
 
 - Context menu: Number of coils can be adjusted. Note that it uses more CPU with more coils.
 
+![Coil](images/coil.png)
+
 ## Rad
 
 A Geiger-counter. From 0.02 to 50 milliroentgen.
 
 Has trigger for manual detection and CV for radiation level.
+
+![Rad](images/rad.png)
 
 ## Fil
 
