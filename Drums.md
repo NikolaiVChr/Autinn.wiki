@@ -6,3 +6,4 @@ Bass drum
 **Punch**
 
 Snare drum
+![Punch](images/punch.png)
