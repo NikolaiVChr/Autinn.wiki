@@ -8,6 +8,14 @@ The button selects waveform.
 
 Its possible to get output above -8V to 8V, depending on slider settings. At max slider settings, no more than 5.9V magnitude.
 
+## Axe
+
+A saw/square oscillator emulating 80'ties analog oscillators. Goes well with [[Bass]] module.
+
+The age setting is for how old the electronics are simulated to be.
+
+![Autinn Axe](images/axe.png)
+
 ## Saw
 
 A special saw oscillator. Goes well with [[Bass]] module.
