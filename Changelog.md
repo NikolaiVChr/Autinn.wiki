@@ -1,5 +1,5 @@
 ## Changelog
-2.6.7
+2.6.11
 * Coil spring reverb module.
 * Stomp and Punch drum modules.
 * Rad. A Geiger-counter.
