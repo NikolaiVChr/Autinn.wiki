@@ -20,7 +20,7 @@ Input to CV is +/- 5V, and I want that to span the entire modulation range.
 
 Some knobs that have CV input attached have built-in RGB.
 
-The yellow or green stripe will show the actual value on the knobs scale that is applied:
+The yellow or cyan stripe will show the actual value on the knobs scale that is applied:
 
 ![LED KNOB](images/arc-knob-gold.png)
 
