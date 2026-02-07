@@ -1,14 +1,16 @@
 ## Changelog
-2.6.11
-* Coil spring reverb module.
-* Stomp and Punch drum modules.
-* Rad. A Geiger-counter.
-* Fluencerator: Added chromatic scale
+2.6.12
+* Coil, a new spring reverb module.
+* Stomp and Punch, new drum modules.
+* Rad, a new Geiger-counter module.
+* Axe, a saw/square oscillator modeled to emulate old analog hardware. As it consume more CPU than Saw and Square I will, for now, keep those.
+* Fluencerator: Added chromatic scale.
 * Vxy: Awoken from the dead. This module is again available in an improved version.
 * Polyphonic support added: Deadband, DC, Conv, Imp, Mixer6 (inputs only), Vibrato, Nap, Fluencerator, Square, Saw, Oxcart, Jette, Digi, Vxy and Fil.
-* Added context menu to Mixer6.
+* Added context menu to Mixer6 for reducing main out gain depending on number of active lines.
 * Lots of CPU usage optimizations.
 * Mixer6: Sum the line's poly signals smarter.
+* Fil & Nap: New algorithms for better sound.
 * Mixer6: Handle polyphony in FX return and when only left or right is plugged in.
 * Zod: Rectify stereo before summing and detecting its signal.
 * Zod: Fix static noise from noisegate.
@@ -16,17 +18,16 @@
 * Zod and Non: Decoupled lookahead buffer from RMS average time.
 * Digi: Simplified.
 * DC: Much more simple and sturdy.
-* Mixer6: Better filtering.
-* Vibrato: Use ringbuffer instead of array. Smooth width knob input.
+* Mixer6: Better EQ filtering.
+* Vibrato: Use ring-buffer instead of array. Smooth width knob input.
 * Rebel: Fixed trigger was broken.
 * Bass: Clamp to 12V in case resonance goes nuts.
 * Fil: NaN protection.
 * Zod: Added 4x Oversampling. Fixed Gain Staging: Now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
 * Non: Added 4x Oversampling. Fixed Limiter Overshoot: switched to Feed-Forward topology with instant attack. Replaced queue with static Ring Buffer. Fixed Gain Staging: Limiter now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
-* Fil: Made it sound better.
 * Fluencerator: Divide by zero protection. Prevent race condition if json saves phrase at same time it being updated.
-* Mixer6: Make sure filters run all the time even if their outputs are not used.
-* Bass: If accent arrive slightly late, restart the note as accent.
+* Mixer6: Make sure EQ filters run all the time even if their outputs are not used.
+* Bass: If accent input arrive slightly late, restart the note as accented.
 * Amp: Remove SIMD optimization it was flawed.
 * Zod: Use ring buffer instead of queue.
 * Flora: Better handling of NaN.
