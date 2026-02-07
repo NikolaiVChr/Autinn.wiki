@@ -1,4 +1,4 @@
-ATTENUATORS
+### ATTENUATORS
 
 Unless stated otherwise:
 * When turned fully anti-clockwise they are closed.
@@ -16,7 +16,7 @@ Input to CV is +/- 5V, and I want that to span the entire modulation range.
 
 
 
-LED KNOBS
+### LED KNOBS
 
 Some knobs that have CV input attached have built-in RGB.
 
