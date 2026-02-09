@@ -1,42 +1,25 @@
 ## Changelog
-2.6.12
+2.6.17
+* Rad, a new Geiger-counter module.
 * Coil, a new spring reverb module.
 * Stomp and Punch, new drum modules.
-* Rad, a new Geiger-counter module.
-* Axe, a saw/square oscillator modeled to emulate old analog hardware. As it consume more CPU than Saw and Square I will, for now, keep those.
-* Fluencerator: Added chromatic scale.
+* Axe, a saw/square oscillator modeled to emulate old analog hardware. As it consume more CPU than Saw and Square I will, for now, keep those although Axe sounds better.
 * Vxy: Awoken from the dead. This module is again available in an improved version.
+* Fluencerator: Added chromatic scale. Added 2 context menu options; Keep gate open when following note is gliding and force all notes before a glide to have a duration of 1 clock cycle. Fixed mixolydian scale.
 * Polyphonic support added: Deadband, DC, Conv, Imp, Mixer6 (inputs only), Vibrato, Nap, Fluencerator, Square, Saw, Oxcart, Jette, Digi, Vxy and Fil.
-* Added context menu to Mixer6 for reducing main out gain depending on number of active lines.
-* Lots of CPU usage optimizations.
-* Mixer6: Sum the line's poly signals smarter.
-* Fil & Nap: New algorithms for better sound.
-* Mixer6: Handle polyphony in FX return and when only left or right is plugged in.
-* Zod: Rectify stereo before summing and detecting its signal.
-* Zod: Fix static noise from noisegate.
-* Zod and Non: 15 ms lookahead. Noisegate highest priority in static curve in Zod.
-* Zod and Non: Decoupled lookahead buffer from RMS average time.
-* Digi: Simplified.
+* Bass: ENVMOD knob now works relative, added context menu option for old behavior. If accent input arrive slightly late, it now restart the note as accented, but must still arrive during attack phase or the note wont be accented.
+* Mixer6: Added context menu for reducing main out gain depending on number of active lines. Better EQ filtering.
+* Imp: Better EQ.
+* Fil: New simpler algorithm.
+* Nap: Algorithm improvement.
 * DC: Much more simple and sturdy.
-* Mixer6: Better EQ filtering.
-* Vibrato: Use ring-buffer instead of array. Smooth width knob input.
+* Vibrato: Smooth width knob input.
 * Rebel: Fixed trigger was broken.
-* Bass: Clamp to 12V in case resonance goes nuts.
-* Fil: NaN protection.
-* Zod: Added 4x Oversampling. Fixed Gain Staging: Now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
-* Non: Added 4x Oversampling. Fixed Limiter Overshoot: switched to Feed-Forward topology with instant attack. Replaced queue with static Ring Buffer. Fixed Gain Staging: Limiter now accounts for Makeup Gain to prevent clipping. Replaced non-linear output saturation with hard safety clamp.
-* Fluencerator: Divide by zero protection. Prevent race condition if json saves phrase at same time it being updated.
-* Mixer6: Make sure EQ filters run all the time even if their outputs are not used.
-* Bass: If accent input arrive slightly late, restart the note as accented.
-* Amp: Remove SIMD optimization it was flawed.
-* Zod: Use ring buffer instead of queue.
-* Flora: Better handling of NaN.
-* Fluencerator: Clock input decides number of voices.
-* Rebel: Use VCV Racks random generator to avoid freezes.
-* Bass: Better protection against NaN in filter.
-* Fluencerator: Fixed some memory issues, that could cause popping.
-* Disee: Stop allocating inside process loop
 * Deadband: Width of zero now mean bypass
+* Zod: Rectify stereo before summing and detecting its signal. Fix static noise from noise-gate. Noise-gate is now highest priority in static curve.
+* Zod and Non: 15 ms lookahead. Decoupled lookahead buffer from RMS average time. Added 4x Oversampling. Replaced non-linear output saturation with hard clamp. Fixed Limiter overshoot, can now instant attack.
+* Lots of CPU usage optimizations in most modules.
+* Many minor improvements and fixes in all modules.
 
 2.1.0
 * Tooltips on more ports.
