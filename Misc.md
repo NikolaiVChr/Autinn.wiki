@@ -7,7 +7,7 @@ A spring reverb.
 - Reflection: How much energy is lost when vibration hit either end of the spring. 1.0 means no energy is lost, and 1.2 mean it defies physics and gain energy.
 - Mix: Dry or wet.
 - Tension: How much the spring is stretched out.
-- Inertia: How big the spring is.
+- Inertia: Spring size.
 - Damp: Dampen the high freq. noisy oscillations by turning this down.
 
 - Context menu: Number of coils can be adjusted. Note that it uses more CPU with more coils.
@@ -18,7 +18,7 @@ A spring reverb.
 
 A Geiger-counter. From 0.02 to 50 milliroentgen.
 
-Has trigger for manual detection and CV for radiation level.
+Has trigger for manual detection and CV for radiation level. Atm. the background radiation cannot be turned off.
 
 ![Rad](images/rad.png)
 
@@ -51,7 +51,7 @@ Can be used for audio rate as well as CV voltages.
 ## Deadband
 
 This is a deadband. The width is how much the deadband zone should be on each side of origin of input.
-Width can be from 0V to 5V.
+Width can be from 0V to 5V. Zero width means the module does nothing.
 Optionally the gap can be specified from 0% to 100%. Having a gap means the output will not start from 0V when it passes the width, at 100% gap everything within width will be 0V and everything outside will just as input.
 
 ![Autinn Digi](https://i.postimg.cc/28RYBQ9m/image.png)
@@ -73,7 +73,7 @@ AC to DC module.
 A typical use for this is to just measure DC offset of audio. Just connect the output to RJModules Display or Fundamentals Scope, and you get a readout of the value.
 In theory you could also invert the polarity and add it to the audio, and then you have a DC blocker, this I haven't tested though.
 
-The light will be green if DC is low, become more blue for negative DC and more red for positive DC.
+The light will be green if DC is low, become more blue for negative DC and more red for positive DC. (lights reflect 1st poly channel)
 
 Is meant for audio, not CV signals.
 
