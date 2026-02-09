@@ -14,6 +14,12 @@ The octave range it outputs cannot be changed, but if you need it higher or lowe
 
 The tooltips on the rest of knobs should be self-explanatory. (I hope)
 
+Context menu options:
+* Keep gate open when following note is gliding
+* Force all notes before a glide to have a duration of 1 clock cycle.
+
+Hint: If using this module with Autinn Bass, then enable both those options.
+
 ![image](https://user-images.githubusercontent.com/3764194/146287074-48389ca7-a4c6-43b4-a517-ff90bbd6d0c0.png)
 
 
