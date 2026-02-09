@@ -1,5 +1,5 @@
 ## Changelog
-2.6.17
+2.6.18
 * Rad, a new Geiger-counter module.
 * Coil, a new spring reverb module.
 * Stomp and Punch, new drum modules.
@@ -16,8 +16,8 @@
 * Vibrato: Smooth width knob input.
 * Rebel: Fixed trigger was broken.
 * Deadband: Width of zero now mean bypass
-* Zod: Rectify stereo before summing and detecting its signal. Fix static noise from noise-gate. Noise-gate is now highest priority in static curve.
-* Zod and Non: 15 ms lookahead. Decoupled lookahead buffer from RMS average time. Added 4x Oversampling. Replaced non-linear output saturation with hard clamp. Fixed Limiter overshoot, can now instant attack.
+* Zod: Fix static noise from noise-gate. Noise-gate is now highest priority in static curve.
+* Zod and Non: 15 ms lookahead. Decoupled lookahead buffer from RMS average time. Added 4x Oversampling. Replaced non-linear output saturation with hard clamp. Fixed Limiter overshoot, can now instant attack. Stereo input is no longer summed, its individually rectified and then max magnitude is used.
 * Lots of CPU usage optimizations in most modules.
 * Many minor improvements and fixes in all modules.
 
