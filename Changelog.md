@@ -18,6 +18,7 @@
 * Deadband: Width of zero now mean bypass
 * Zod: Fix static noise from noise-gate. Noise-gate is now highest priority in static curve.
 * Zod and Non: 15 ms lookahead. Decoupled lookahead buffer from RMS average time. Added 4x Oversampling. Replaced non-linear output saturation with hard clamp. Fixed Limiter overshoot, can now instant attack. Stereo input is no longer summed, its individually rectified and then max magnitude is used.
+* LED knobs on most knobs that can be modified with CV.
 * Lots of CPU usage optimizations in most modules.
 * Many minor improvements and fixes in all modules.
 
