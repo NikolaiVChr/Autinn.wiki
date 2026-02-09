@@ -4,7 +4,7 @@
 A combined Compressor, Expander, Limiter, and Noise-gate.
 
 ## Top knob row - Thresholds
-These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Except limiter, its lower limit is -15dB. Note stereo signal are summed before RMS/peak detection.
+These knobs go linear from -70dB to +7.5dB, where 5V is 0dB. Except limiter, its lower limit is -15dB.
 
 **Noisegate:** Below this RMS detection, signal gets silenced.
 
@@ -49,9 +49,9 @@ Note that these domains can switch much faster than the refresh rate of the ligh
 The VU meters is left the input and right the final output (after out-gain is applied).
 
 ## Priorities
-The noisegate has highest priority. Then comes limiter, expander and compressor last.
+The noise-gate has highest priority. Then comes limiter, expander and compressor last.
 
-This means that if you for example dial noisegate threshold higher than expander (and its knee), the expander will never go into effect.
+This means that if you for example dial noise-gate threshold higher than expander (and its knee), the expander will never go into effect.
 
 ## Sidechain
 
@@ -62,7 +62,7 @@ It is often employed for using the compressor for ducking. Or for sending in a c
 ## Notes
 Between Expander and Compressor thresholds, signal gain is unity (unchanged) except in the knee regions.
 
-To disable noisegate just dial its threshold fully counter-clockwise, -70dB is off.
+To disable noise-gate just dial its threshold fully counter-clockwise, -70dB is off.
 
 To disable limiter just dial its threshold fully clockwise, +7.5dB is around 12V meaning effectively off.
 
