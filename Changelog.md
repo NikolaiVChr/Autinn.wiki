@@ -1,4 +1,7 @@
 ## Changelog
+2.6.21 (not published yet)
+* Added context menu option to turn the limiter into a maximizer.
+
 2.6.18
 * Rad, a new Geiger-counter module.
 * Coil, a new spring reverb module.
