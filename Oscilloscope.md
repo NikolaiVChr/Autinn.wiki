@@ -1,6 +1,6 @@
 # Autinn Scope
 
-![Autinn Scope](images/scope-1)
+![Autinn Scope](images/scope-1.png)
 
 **Scope** is a high-performance, 4-channel oscilloscope (40 HP) designed for precise visualization of both audio and control voltages in VCV Rack. It features smart triggering, statistical analysis, and a rendering engine that preserves waveform outline even when zoomed out.
 
@@ -63,7 +63,7 @@ Precise triggering ensures stable viewing of periodic signals.
 * Maps **Channel C -> X** and **Channel D -> Y**.
 * Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
 
-![Autinn Scope](images/scope-xy)
+![Autinn Scope](images/scope-xy.png)
 
 ### Trigger Output
 
@@ -102,4 +102,4 @@ Right-click the module to access additional settings:
 * Color coded for which channel is selected as source.
 * Off means Ext. triggering is selected as source.
 
-![Autinn Scope](images/scope-2)
+![Autinn Scope](images/scope-2.png)
