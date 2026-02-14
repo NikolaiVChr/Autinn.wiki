@@ -32,6 +32,7 @@ All modules are either dual or polyphony, except for:
 * Mera
 * Flopper
 * Sjip
+* Scope
 
 ==Download==
 
