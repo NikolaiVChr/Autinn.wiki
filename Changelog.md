@@ -1,5 +1,6 @@
 ## Changelog
-2.6.21 (not published yet)
+2.6.21
+* Scope, a new oscillator module.
 * Added context menu option to turn the limiter into a maximizer.
 
 2.6.18
