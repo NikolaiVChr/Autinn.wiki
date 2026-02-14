@@ -17,12 +17,13 @@
 * 8 vertical divisions (industry standard for audio scopes).
 * 20 Horizontal divisions.
 * When drawing signal with higher frequency than time/div setting, it displays waveforms so that the outline of the signal waveforms is preserved despite the lack of pixel resolution.
+* AC or DC coupled inputs.
 
 ## Channel Controls (Vertical)
 
 Each of the four channels (A, B, C, D) features independent controls:
 
-* **Input:** Inputs for Audio or CV.
+* **Input:** Inputs for Audio or CV. In context menu you can choose AC or DC coupling. You can also choose renderer optimized for audio or CV per channel.
 * **Pos:** Vertical offset to position the waveform on the screen.
 * **Scale:** Sets the vertical sensitivity (Volts per Division).
 * Range: **5 mV/Div** to **20 V/Div**.
@@ -79,7 +80,7 @@ Precise triggering ensures stable viewing of periodic signals.
 
 * *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
 
-* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves.
+* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves. That can however make CV signals look jagged, so in context menu you can select input type.
 
 ## Context Menu
 
@@ -87,6 +88,7 @@ Right-click the module to access additional settings:
 
 * **Show Grid / Baselines / Centerline:** Toggle visual helpers.
 * **Auto time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
+* **Input type:** Setting these to CV or Audio to match what you feed in, improves the rendering of waveforms.
 
 ## Lights
 
