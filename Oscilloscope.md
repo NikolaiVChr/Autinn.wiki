@@ -89,6 +89,7 @@ Right-click the module to access additional settings:
 * **Show Grid / Baselines / Centerline:** Toggle visual helpers.
 * **Auto time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
 * **Input type:** Setting these to CV or Audio to match what you feed in, improves the rendering of waveforms.
+* **AC coupled:** Enabling this will remove DC offset from all channels.
 
 ## Lights
 
