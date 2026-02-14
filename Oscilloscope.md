@@ -1,0 +1,105 @@
+# Autinn Scope
+
+![Autinn Scope](images/scope-1)
+
+**Scope** is a high-performance, 4-channel oscilloscope (40 HP) designed for precise visualization of both audio and control voltages in VCV Rack. It features smart triggering, statistical analysis, and a rendering engine that preserves waveform outline even when zoomed out.
+
+**Overview**
+* Auto time/div option.
+* Option for external trigger signal.
+* CV output of triggers.
+* X-Y Lissajous mode.
+* Three text stats modes.
+* Holdoff function.
+* 3 trigger modes.
+* Freeze function.
+* Trigger on rising or falling edges.
+* 8 vertical divisions (industry standard for audio scopes).
+* 20 Horizontal divisions.
+* When drawing signal with higher frequency than time/div setting, it displays waveforms so that the outline of the signal waveforms is preserved despite the lack of pixel resolution.
+
+## Channel Controls (Vertical)
+
+Each of the four channels (A, B, C, D) features independent controls:
+
+* **Input:** Inputs for Audio or CV.
+* **Pos:** Vertical offset to position the waveform on the screen.
+* **Scale:** Sets the vertical sensitivity (Volts per Division).
+* Range: **5 mV/Div** to **20 V/Div**.
+* **OFF:** Disables the channel processing and hides it from the display.
+
+## Timebase (Horizontal)
+
+* **Time:** Sets the horizontal time resolution.
+* Range: **10 µs/Div** to **1.0 s/Div**.
+* The display features 20 horizontal divisions, offering a wide view of the signal history.
+
+* **Auto Time:** Automatically detects the frequency of the trigger source and adjusts the time to display a stable waveform.
+* *Note:* The number of cycles shown in AUTO mode can be configured in the right-click menu (default is 3).
+
+
+## Triggering
+
+Precise triggering ensures stable viewing of periodic signals.
+
+* **Source:** Selects which signal drives the trigger (Channels A, B, C, D, or EXT).
+* **Ext In:** Dedicated input for an external trigger source (selectable via the Source button).
+* **Level:** Sets the voltage threshold the signal must cross to activate the trigger.
+* **Edge:** Toggles between triggering on the rising or falling edge of the signal.
+* **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.
+* Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering / ghosting.
+* Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it off.
+* The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for 1.2V to 1.1V.
+
+* Note that the trigger itself is positioned left, at the start of the display.
+
+### Trigger Modes
+
+* **AUTO:** Updates the display continuously. If a trigger is found, it syncs to it. If no trigger is found within a short timeout, it rolls the display so you can still see the signal.
+* **NORM:** Updates the display **only** when a valid trigger event occurs. The screen remains frozen if a trigger is not found.
+* **SINGLE:** Waits for a single valid trigger event, updates the screen once, and then automatically engages FREEZE.
+* **X-Y:** Lissajous mode.
+* Maps **Channel A -> X** and **Channel B -> Y**.
+* Maps **Channel C -> X** and **Channel D -> Y**.
+* Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
+
+![Autinn Scope](images/scope-xy)
+
+### Trigger Output
+
+* **Trig Out:** Outputs a 10V pulse whenever the scope triggers. This allows Scope to act as a clock source or frequency divider based on the incoming signal. It will output triggers even during holdoff or freeze.
+
+## Display & Statistics
+
+* **FREEZE:** Instantly pauses the display buffers for inspection.
+* **STATS:** Overlays real-time measurements on the screen. Press the button to cycle modes:
+1. **OFF:** Clean display.
+2. **Trigger Source:** Shows stats only for the channel currently driving the trigger.
+3. **ALL:** Shows stats for all active channels.
+
+* *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
+
+* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves.
+
+## Context Menu
+
+Right-click the module to access additional settings:
+
+* **Show Grid / Baselines / Centerline:** Toggle visual helpers.
+* **Auto time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
+
+## Lights
+
+* Trigger light for when trigger is found. (note that triggers during holdoff or freeze wont show)
+* Auto-time light accompanied by LED time knob that shows it current internal setting.
+* Freeze light. Yellow for pending freeze. Red for frozen.
+* Mode and edge detecting lights.
+
+**Source light**
+* Steady when filling the screen after found trigger.
+* Rapid blinking for scanning for trigger.
+* Slow fading in and out for holdoff.
+* Color coded for which channel is selected as source.
+* Off means Ext. triggering is selected as source.
+
+![Autinn Scope](images/scope-2)
