@@ -1,4 +1,11 @@
 ## Changelog
+2.6.23
+* Scope: Fixed bug in falling edge detection. Ticks on main knobs. AC coupling is now per channel. Added buttons to switch between audio or CV optimized rendering.
+* Fluencerator: Generate CV is now polyphonic. Added context menu option to start the new phrase immediately after generation.
+
+2.6.22
+* Scope: AC coupling option.
+
 2.6.21
 * Scope, a new oscillator module.
 * Added context menu option to turn the limiter into a maximizer.
