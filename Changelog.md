@@ -1,6 +1,9 @@
 ## Changelog
+2.6.25
+* Scope: Stop flicking of waveforms due to dynamic sample decimation responding to auto-time micro adjustments.
+
 2.6.24
-* AUTO mode when no trigger is found (rolling) will now show the signal live instead of filling the display like a slideshow.
+* Scope: AUTO mode when no trigger is found (rolling) will now show the signal live instead of filling the display like a slideshow.
 
 2.6.23
 * Scope: Fixed bug in falling edge detection. Ticks on main knobs. AC coupling is now per channel. Added buttons to switch between audio or CV optimized rendering.
