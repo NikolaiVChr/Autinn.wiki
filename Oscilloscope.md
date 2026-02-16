@@ -65,7 +65,7 @@ Precise triggering ensures stable viewing of periodic signals.
 * Maps **Channel C -> X** and **Channel D -> Y**.
 * Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
 
-![Autinn Scope](images/scope-xy.png)
+![Autinn Scope Lissajous](images/scope-xy.png)![Autinn Scope X-Y](images/scope-xy-2.png)
 
 ### Trigger Output
 
