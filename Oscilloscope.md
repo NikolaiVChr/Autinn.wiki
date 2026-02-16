@@ -16,7 +16,7 @@
 * Trigger on rising or falling edges.
 * 8 vertical divisions (industry standard for audio scopes).
 * 20 Horizontal divisions.
-* When drawing signal with higher frequency than time/div setting, it displays waveforms so that the outline of the signal waveforms is preserved despite the lack of pixel resolution.
+* When drawing signal with higher frequency than time/div setting, it displays waveforms so that the outline of the signal waveforms is preserved despite the lack of pixel resolution. (if CV input is not toggled)
 * AC or DC coupled inputs.
 
 ## Channel Controls (Vertical)
@@ -28,6 +28,7 @@ Each of the four channels (A, B, C, D) features independent controls:
 * **Scale:** Sets the vertical sensitivity (Volts per Division).
 * Range: **5 mV/Div** to **20 V/Div**.
 * **OFF:** Disables the channel processing and hides it from the display.
+* **CV:** Toggles between rendering optimized for audio or CV.
 
 ## Timebase (Horizontal)
 
@@ -48,9 +49,9 @@ Precise triggering ensures stable viewing of periodic signals.
 * **Level:** Sets the voltage threshold the signal must cross to activate the trigger.
 * **Edge:** Toggles between triggering on the rising or falling edge of the signal.
 * **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.
-* Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering / ghosting.
+* Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering.
 * Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it off.
-* The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for 1.2V to 1.1V.
+* The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for passing first 1.2V then 1.1V.
 
 * Note that the trigger itself is positioned left, at the start of the display.
 
@@ -72,7 +73,7 @@ Precise triggering ensures stable viewing of periodic signals.
 
 ## Display & Statistics
 
-* **FREEZE:** Instantly pauses the display buffers for inspection.
+* **FREEZE:** Pauses the display for signal inspection. If time/div is high, you will see it fill up the screen before freezing.
 * **STATS:** Overlays real-time measurements on the screen. Press the button to cycle modes:
 1. **OFF:** Clean display.
 2. **Trigger Source:** Shows stats only for the channel currently driving the trigger.
@@ -80,7 +81,7 @@ Precise triggering ensures stable viewing of periodic signals.
 
 * *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
 
-* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves. That can however make CV signals look jagged, so in context menu you can select input type.
+* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves. That can however make CV signals look jagged, so with the CV buttons you can select input type.
 
 ## Context Menu
 
@@ -89,7 +90,7 @@ Right-click the module to access additional settings:
 * **Show Grid / Baselines / Centerline:** Toggle visual helpers.
 * **Auto time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
 * **Input type:** Setting these to CV or Audio to match what you feed in, improves the rendering of waveforms.
-* **AC coupled:** Enabling this will remove DC offset from all channels.
+* **AC coupled:** Enabling this will remove DC offset from a channel.
 
 ## Lights
 
