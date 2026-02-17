@@ -46,7 +46,8 @@ Precise triggering ensures stable viewing of periodic signals.
 
 * **Source:** Selects which signal drives the trigger (Channels A, B, C, D, or EXT).
 * **Ext In:** Dedicated input for an external trigger source (selectable via the Source button).
-* **Level:** Sets the voltage threshold the signal must cross to activate the trigger.
+* **Level:** Sets the voltage threshold the signal must cross to activate the trigger.  
+A dashed line will appear in the display as a guide. It will be color-coded to the channel and wont show for Ext. trigger.
 * **Edge:** Toggles between triggering on the rising or falling edge of the signal.
 * **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.  
 Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering.  
@@ -60,10 +61,10 @@ Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it
 * **AUTO:** Updates the display continuously. If a trigger is found, it syncs to it. If no trigger is found within a short timeout, it rolls the display so you can still see the signal.
 * **NORM:** Updates the display **only** when a valid trigger event occurs. The screen remains frozen if a trigger is not found.
 * **SINGLE:** Waits for a single valid trigger event, updates the screen once, and then automatically engages FREEZE.
-* **X-Y:** Lissajous mode.
-* Maps **Channel A -> X<sub>1</sub>** and **Channel B -> Y<sub>1</sub>**.
-* Maps **Channel C -> X<sub>2</sub>** and **Channel D -> Y<sub>2</sub>**.
-* Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
+* **X-Y:** Lissajous mode.  
+Maps **Channel A -> X<sub>1</sub>** and **Channel B -> Y<sub>1</sub>**.  
+Maps **Channel C -> X<sub>2</sub>** and **Channel D -> Y<sub>2</sub>**.  
+Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
 
 ![Autinn Scope X-Y](images/scope-xy-2.png)
 
