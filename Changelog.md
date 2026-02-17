@@ -1,4 +1,7 @@
 ## Changelog
+2.6.26
+* Scope: Refined signal drawing to make it look less coarse. When triggering on a vertical edge, the edge is now visible in the 1st pixel on the left.
+
 2.6.25
 * Scope: Stop flicking of waveforms due to dynamic sample decimation responding to auto-time micro adjustments.
 
