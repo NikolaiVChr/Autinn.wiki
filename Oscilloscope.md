@@ -37,7 +37,7 @@ Range: **10 µs/Div** to **1.0 s/Div**.
 * The display features 20 horizontal divisions, offering a wide view of the signal history.
 
 * **Auto Time:** Automatically detects the frequency of the trigger source and adjusts the time to display a stable waveform.  
-*Note:* The number of cycles shown in AUTO mode can be configured in the right-click menu (default is 3).
+*Note:* The number of cycles shown in auto-time mode can be configured in the right-click menu (default is 3).
 
 
 ## Triggering
