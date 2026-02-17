@@ -23,7 +23,7 @@
 
 Each of the four channels (A, B, C, D) features independent controls:
 
-* **Input:** Inputs for Audio or CV. In context menu you can choose AC or DC coupling. You can also choose renderer optimized for audio or CV per channel.
+* **Input:** Inputs for Audio or CV. In context menu you can choose AC or DC coupling.
 * **Pos:** Vertical offset to position the waveform on the screen.
 * **Scale:** Sets the vertical sensitivity (Volts per Division).
 * Range: **5 mV/Div** to **20 V/Div**.
