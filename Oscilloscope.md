@@ -75,36 +75,36 @@ It will output triggers even during holdoff or freeze.
 ## Display & Statistics
 
 * **FREEZE:** Pauses the display for signal inspection. If time/div is high, you will see it fill up the screen before freezing.
-* **STATS:** Overlays real-time measurements on the screen. Press the button to cycle modes:
-    1. **OFF:** Clean display.
-    2. **Trigger Source:** Shows stats only for the channel currently driving the trigger.
-    3. **ALL:** Shows stats for all active channels.
+* **STATS:** Overlays real-time measurements on the screen. Press the button to cycle modes:  
+**OFF:** Clean display.  
+**Trigger Source:** Shows stats only for the channel currently driving the trigger.  
+**ALL:** Shows stats for all active channels.
 
 * *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
 
-* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) even when zoomed out, preventing disappearing waves. That can however make CV signals look jagged, so with the CV buttons you can select input type.
+* **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) when zoomed out, preventing disappearing peaks. That can however make CV signals look jagged, so with the CV buttons you can select input type.
 
 ## Context Menu
 
 Right-click the module to access additional settings:
 
 * **Show Grid / Baselines / Centerline:** Toggle visual helpers.
-* **Auto time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
+* **Auto-time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
 * **Input type:** Setting these to CV or Audio to match what you feed in, improves the rendering of waveforms.
 * **AC coupled:** Enabling this will remove DC offset from a channel.
 
 ## Lights
 
-* Trigger light for when trigger is found. (note that triggers during holdoff or freeze wont show)
-* Auto-time light accompanied by LED time knob that shows it current internal setting.
-* Freeze light. Yellow for pending freeze. Red for frozen.
-* Mode and edge detecting lights.
+* **Trigger light** for when trigger is found. (note that triggers during holdoff or freeze wont show)
+* **Auto-time light** accompanied by LED time knob that shows it current internal setting.
+* **Freeze light.** Yellow for pending freeze. Red for frozen.
+* **Mode** and **Edge detecting** lights.
+* **Source light**
+    * Color coded for which channel is selected as source.
+    * Off means Ext. triggering is selected as source.
+    * Steady when filling the screen after found trigger.
+    * Rapid blinking for scanning for trigger.
+    * Slow fading in and out for holdoff.
 
-**Source light**
-* Steady when filling the screen after found trigger.
-* Rapid blinking for scanning for trigger.
-* Slow fading in and out for holdoff.
-* Color coded for which channel is selected as source.
-* Off means Ext. triggering is selected as source.
 
 ![Autinn Scope Lissajous](images/scope-xy.png)
