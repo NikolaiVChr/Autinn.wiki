@@ -61,23 +61,24 @@ Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it
 * **NORM:** Updates the display **only** when a valid trigger event occurs. The screen remains frozen if a trigger is not found.
 * **SINGLE:** Waits for a single valid trigger event, updates the screen once, and then automatically engages FREEZE.
 * **X-Y:** Lissajous mode.
-* Maps **Channel A -> X** and **Channel B -> Y**.
-* Maps **Channel C -> X** and **Channel D -> Y**.
+* Maps **Channel A -> X<sub>1</sub>** and **Channel B -> Y<sub>1</sub>**.
+* Maps **Channel C -> X<sub>2</sub>** and **Channel D -> Y<sub>2</sub>**.
 * Good for viewing stereo phase, complex harmonic motion, or vector synthesis.
 
 ![Autinn Scope X-Y](images/scope-xy-2.png)
 
 ### Trigger Output
 
-* **Trig Out:** Outputs a 10V pulse whenever the scope triggers. This allows Scope to act as a clock source or frequency divider based on the incoming signal. It will output triggers even during holdoff or freeze.
+* **Trig Out:** Outputs a 10V pulse whenever the scope triggers. This allows Scope to act as a clock source or frequency divider based on the incoming signal.  
+It will output triggers even during holdoff or freeze.
 
 ## Display & Statistics
 
 * **FREEZE:** Pauses the display for signal inspection. If time/div is high, you will see it fill up the screen before freezing.
 * **STATS:** Overlays real-time measurements on the screen. Press the button to cycle modes:
-1. **OFF:** Clean display.
-2. **Trigger Source:** Shows stats only for the channel currently driving the trigger.
-3. **ALL:** Shows stats for all active channels.
+    1. **OFF:** Clean display.
+    2. **Trigger Source:** Shows stats only for the channel currently driving the trigger.
+    3. **ALL:** Shows stats for all active channels.
 
 * *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
 
