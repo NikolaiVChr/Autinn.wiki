@@ -25,19 +25,19 @@ Each of the four channels (A, B, C, D) features independent controls:
 
 * **Input:** Inputs for Audio or CV. In context menu you can choose AC or DC coupling.
 * **Pos:** Vertical offset to position the waveform on the screen.
-* **Scale:** Sets the vertical sensitivity (Volts per Division).
-* Range: **5 mV/Div** to **20 V/Div**.
+* **Scale:** Sets the vertical sensitivity (Volts per Division).  
+Range: **5 mV/Div** to **20 V/Div**.
 * **OFF:** Disables the channel processing and hides it from the display.
 * **CV:** Toggles between rendering optimized for audio or CV.
 
 ## Timebase (Horizontal)
 
-* **Time:** Sets the horizontal time resolution.
-* Range: **10 µs/Div** to **1.0 s/Div**.
+* **Time:** Sets the horizontal time resolution.  
+Range: **10 µs/Div** to **1.0 s/Div**.
 * The display features 20 horizontal divisions, offering a wide view of the signal history.
 
-* **Auto Time:** Automatically detects the frequency of the trigger source and adjusts the time to display a stable waveform.
-* *Note:* The number of cycles shown in AUTO mode can be configured in the right-click menu (default is 3).
+* **Auto Time:** Automatically detects the frequency of the trigger source and adjusts the time to display a stable waveform.  
+*Note:* The number of cycles shown in AUTO mode can be configured in the right-click menu (default is 3).
 
 
 ## Triggering
@@ -48,9 +48,9 @@ Precise triggering ensures stable viewing of periodic signals.
 * **Ext In:** Dedicated input for an external trigger source (selectable via the Source button).
 * **Level:** Sets the voltage threshold the signal must cross to activate the trigger.
 * **Edge:** Toggles between triggering on the rising or falling edge of the signal.
-* **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.
-* Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering.
-* Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it off.
+* **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.  
+Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering.  
+Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it off.
 * The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for passing first 1.2V then 1.1V.
 
 * Note that the trigger point itself is positioned left, at the start of the display.
