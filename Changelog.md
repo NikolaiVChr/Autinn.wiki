@@ -1,4 +1,8 @@
 ## Changelog
+2.6.28
+* Scope: Fixed AC-coupled dc-blockers had too high cutoff, since this is digital there is no reason for not using lower cutoff to distort low frequencies less. Fixed that trigger in AC-coupled mode would still trigger on DC-coupled signal when it was set to AC-coupled.
+* Fil: Preserve phase of deep bass better.
+
 2.6.26
 * Scope: Refined signal drawing to make it look less coarse. When triggering on a vertical edge, the edge is now visible in the 1st pixel on the left.
 
