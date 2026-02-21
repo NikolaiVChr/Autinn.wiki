@@ -4,10 +4,21 @@ A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, s
 
 This module is not in the VCV library yet .. soon.
 
+**Overview**
+* Dual oscillator with master and slave.
+* Four basic morphable waveforms per oscillator.
+* Age control over electronics degradation and resulting drift and waveform changes.  
+* The drift uses prime numbers to avoid repeating patterns the brain can pick up on.
+* Analog waveforms with tube-like saturation.
+* Cross modulation with through-zero FM (the slave's phase can go backwards when FM modulated by masters amplitude)
+* Can toggle screaming hard sync
+* External sync input.
+* Triple anti-aliased; polyBLAMP, polyBLEP and oversample.
+* Solo outputs, plus ring modulation and sum.
+
 The age setting is for how old the electronics are simulated to be.
 
-![Autinn Axe](images/excavi-1.png)
-
+![Autinn Excavi](images/excavi-1.png)
 
 ## Jette
 
