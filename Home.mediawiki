@@ -2,7 +2,9 @@
 
 Currently at version 2.6.29
 
-[[images/lineup-2.6.25.png|The Autinn plug-in modules]]
+[[images/lineup-2.6.29a.png|The Autinn plug-in modules 1]]
+
+[[images/lineup-2.6.29b.png|The Autinn plug-in modules 2]]
 
 ==Manual==
 
