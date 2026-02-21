@@ -1,3 +1,14 @@
+## Excavi
+
+A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, screaming hard sync, and vintage analog degradation and drift.
+
+This module is not in the VCV library yet .. soon.
+
+The age setting is for how old the electronics are simulated to be.
+
+![Autinn Axe](images/excavi-1.png)
+
+
 ## Jette
 
 Oscillator. Control the fundamental and its harmonics amplitudes with the sliders.
