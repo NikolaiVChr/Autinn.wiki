@@ -20,11 +20,14 @@ This module is not in the VCV library yet .. soon.
 * The age setting is for how old the electronics are simulated to be. It affects both drift and waveform shape.
 * Cross modulation is FM modulation of slave oscillator from master oscillator amplitude.  
 Note that negative frequency from modulation is possible and will result in slave phase running backwards.
+* Pressing the hard sync button will toggle the mode. When enabled the slave is synced to master each phase completion of master.
 
 **Inputs**
 * Age CV is 10 years per volt.
 * Cross modulation CV is divided by 5 and then multiplied to knob setting.
 * Gain CV is 10V to reach 0 dB if knob is turned fully counter-clockwise.
+* A pulse or gate signal on hard sync CV input will toggle the mode.
+* Ext. sync CV will sync master oscillator.
 
 ![Autinn Excavi](images/excavi-1.png)
 
