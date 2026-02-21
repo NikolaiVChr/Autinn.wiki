@@ -23,7 +23,7 @@ Note that negative frequency from modulation is possible and will result in slav
 * Pressing the hard sync button will toggle the mode. When enabled the slave is synced to master each phase completion of master.
 
 **Inputs**
-* 1V/Oct 
+* The polyphony of 1V/Oct for master will decide the polyphony of the module.
 * Age CV is 10 years per volt.
 * Cross modulation CV is divided by 5 and then multiplied to knob setting.
 * Gain CV is 10V to reach 0 dB if knob is turned fully counter-clockwise.
