@@ -23,11 +23,15 @@ Note that negative frequency from modulation is possible and will result in slav
 * Pressing the hard sync button will toggle the mode. When enabled the slave is synced to master each phase completion of master.
 
 **Inputs**
+* 1V/Oct 
 * Age CV is 10 years per volt.
 * Cross modulation CV is divided by 5 and then multiplied to knob setting.
 * Gain CV is 10V to reach 0 dB if knob is turned fully counter-clockwise.
 * A pulse or gate signal on hard sync CV input will toggle the mode.
 * Ext. sync CV will sync master oscillator.
+
+**CPU usage**
+* This is not a cheap module to run, especially in polyphonic mode.
 
 ![Autinn Excavi](images/excavi-1.png)
 
