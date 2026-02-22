@@ -2,7 +2,7 @@
 
 A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, screaming hard sync, and vintage analog degradation and drift.
 
-![Autinn Excavi](images/excavi-1.png)
+![Autinn Excavi](images/excavi.png)
 
 This module is not in the VCV library yet .. soon.
 
