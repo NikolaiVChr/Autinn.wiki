@@ -2,6 +2,8 @@
 
 A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, screaming hard sync, and vintage analog degradation and drift.
 
+![Autinn Excavi](images/excavi-1.png)
+
 This module is not in the VCV library yet .. soon.
 
 **Overview**
@@ -32,8 +34,6 @@ Note that negative frequency from modulation is possible and will result in slav
 
 **CPU usage**
 * This is not a cheap module to run, especially in polyphonic mode.
-
-![Autinn Excavi](images/excavi-1.png)
 
 ## Jette
 
