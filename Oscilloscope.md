@@ -54,7 +54,7 @@ A dashed line will appear in the display as a guide. It will be color-coded to t
 * **Holdoff:** Adds a delay after a trigger event (after filling the display) before the scope listens for the next trigger.  
 Essential for viewing complex waveforms (like AM synthesis or complex sequences) to prevent double-triggering.  
 Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it off.
-* The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for passing first 1.2V then 1.1V.
+* The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for passing first 1.2V then 1.1V. The width of the trigger line in the display indicates the hysteresis width.
 
 * Note that the trigger point itself is positioned left, at the start of the display.
 
