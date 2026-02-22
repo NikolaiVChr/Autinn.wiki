@@ -1,4 +1,18 @@
 ## Changelog
+
+2.6.30
+* Dynamic oversampling on Oxcart, Axe and Excavi.
+* Fixed anti-alias bug in Excavi and Axe.
+* Add roof LP to Excavi, Axe to further reduce their aliasing.
+* Fix compile error on some systems.
+* Fix gain and cross-mod CVs was multiplying instead of summing in Excavi.
+
+2.6.29
+* Excavi: New oscillator module.
+* Better HP filters.
+* Oxcart: Oversample on top of minBLEP.
+* Scope: Thickness of trigger line now indicates hysteresis for trigger.
+
 2.6.28
 * Scope: Fixed AC-coupled dc-blockers had too high cutoff, since this is digital there is no reason for not using lower cutoff to distort low frequencies less. Fixed that trigger in AC-coupled mode would still trigger on DC-coupled signal when it was set to AC-coupled.
 * Fil: Preserve phase of deep bass better.
