@@ -4,7 +4,6 @@ A polyphonic complex oscillator featuring morphing waveforms, Through-Zero FM, s
 
 ![Autinn Excavi](images/excavi.png)
 
-This module is not in the VCV library yet .. soon.
 
 **Overview**
 * Dual oscillator with master (A) and slave (B).
