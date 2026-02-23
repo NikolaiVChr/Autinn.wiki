@@ -4,7 +4,6 @@
 
 **Scope** is a high-performance, 4-channel oscilloscope (40 HP) designed for precise visualization of both audio and control voltages in VCV Rack. It features smart triggering, statistical analysis, and a rendering engine that preserves waveform outline even when zoomed out.
 
-This module is not in the VCV library yet, in a couple of days it should be.
 
 **Overview**
 * Auto time/div option.
