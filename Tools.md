@@ -9,12 +9,12 @@ This module have not been added to the VCV plugin library yet!
 The plugin is designed so you can scan a module, make changes to it, for example add oversampling, then run the scan again and compare to see the effect quantified.
 
 **Scanning a VCO**
-0. If you plan on measuring aliasing, set the Rack sample-rate low, like 44.1KHz or 48KHz.
-1. Select VCO mode
-2. Connect SEND to 1v/oct
-3. Connect VCO out to RETURN
-4. Set the settle time as desired. For VCO with very low cutoff dc-blockers you might want to increase the settle time a bit. But know that time to scan increases significantly by doing that.
-5. Press START and then wait.
+1. If you plan on measuring aliasing, set the Rack sample-rate low, like 44.1KHz or 48KHz.
+2. Select VCO mode
+3. Connect SEND to 1v/oct
+4. Connect VCO out to RETURN
+5. Set the settle time as desired. For VCO with very low cutoff dc-blockers you might want to increase the settle time a bit. But know that time to scan increases significantly by doing that.
+6. Press START and then wait.
 
 **Scanning an effect module**
 1. Select FX mode
