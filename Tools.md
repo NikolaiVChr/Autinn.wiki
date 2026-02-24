@@ -46,7 +46,7 @@ Note: The 1K and 10K are prime frequencies (997 Hz and 9973 Hz). That prevents a
 
 **Interpreting**
 * If a VCO scan ends in a horizontal line, most likely it does not support frequencies higher that the start of the line.
-* If a VCO scan have huge constant positive ratios, then the Aliasmeter could to locate its fundamental it maybe drifted or the VCO is tuned to C3.
+* If a VCO scan have huge constant positive ratios, then the Aliasmeter could not locate its fundamental, it maybe drifted or the VCO is tuned to C3.
 
 **Examples**
 
