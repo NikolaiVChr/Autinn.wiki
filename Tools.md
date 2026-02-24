@@ -53,4 +53,5 @@ Note: The 1K and 10K are prime frequencies (997 Hz and 9973 Hz). That prevents a
 ![Autinn Aliasmeter](images/alias-fil-drive6.25.png) ![Autinn Aliasmeter](images/alias-excavi-sawtooth-master-age0.png)
 
 And lastly, here is output from a sawtooth VCO that has no alias protection, just so you know how it looks when the aliasing is severe at 44.1khz:
+
 ![Autinn Aliasmeter](images/alias-naive-sawtooth.png)
