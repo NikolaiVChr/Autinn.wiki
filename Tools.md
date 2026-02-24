@@ -9,6 +9,7 @@ This module have not been added to the VCV plugin library yet!
 The plugin is designed so you can scan a module, make changes to it, for example add oversampling, then run the scan again and compare to see the effect quantified.
 
 **Scanning a VCO**
+0. If you plan on measuring aliasing, set the Rack sample-rate low, like 44.1KHz or 48KHz.
 1. Select VCO mode
 2. Connect SEND to 1v/oct
 3. Connect VCO out to RETURN
