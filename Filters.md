@@ -9,11 +9,11 @@ It attenuate 24dB/octave.
 It tries to recreate the classic warm sound of the original analog transistor-ladder filter.
 
 **Fauna vs. Flora**
-Fauna uses ZDF and has more accurate cutoff frequency. Flora's cutoff might diverge a small bit from the knob setting.
-Fauna use x2 oversampling, Flora use x2 to x8 depending on Rack framerate. At low/mid sample-rates, Flora uses more CPU.
-Flora; the resonance peak remains strong and screaming even when the drive is pushed hard.
-Fauna; applying heavy drive will squash the resonance peak, preventing clean self-oscillation while distorted.
-Flora cutoff max is 18K Hz, while Fauna is 20K Hz.
+* Fauna uses ZDF and has more accurate cutoff frequency. Flora's cutoff might diverge a small bit from the knob setting.
+* Fauna use x2 oversampling, Flora use x2 to x8 depending on Rack framerate. At low/mid sample-rates, Flora uses more CPU.
+* Flora; the resonance peak remains strong and screaming even when the drive is pushed hard.
+* Fauna; applying heavy drive will squash the resonance peak, preventing clean self-oscillation while distorted.
+* Flora cutoff max is 18K Hz, while Fauna is 20K Hz.
 
 **CUTOFF**
 
