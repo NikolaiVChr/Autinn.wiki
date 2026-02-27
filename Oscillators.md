@@ -25,6 +25,7 @@ Note that negative frequency from modulation is possible and will result in slav
 
 **Inputs**
 * The polyphony of 1V/Oct for master will decide the polyphony of the module.
+* If 1V/Oct for slave is not connected and 1V/Oct for master is, then master's will drive both.
 * Age CV is 10 years per volt.
 * Cross modulation CV is divided by 5 and then added to knob setting.
 * Gain CV is 10V to reach 0 dB if knob is turned fully counter-clockwise.
