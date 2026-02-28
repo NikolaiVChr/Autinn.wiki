@@ -3,7 +3,7 @@
 2.6.31 (not in library yet)
 * Aliasmeter: Measure alias/noise to signal ratio.
 * Excavi: Added shape CV inputs and allowed them to drive the shape negative. Added PWM square shape. Support for soft sync.
-* Scope: Much more reliable freq readout. Polyphony support. Menu in display when clicking on it. Buttons with more than 2 states, now work like switches.
+* Scope: Much more reliable freq readout. Polyphony support. Menu in display when clicking on it. Buttons with more than 2 states, now work like switches. In order to not use too much RAM for polyphony, each channel now uses x4 less memory, this can affect when using high time/div setting that it might not have enough memory to fill the display, especially at higher sample-rates.
 * Coil: Added spacing between the coils, so it works more like a spring and less like delay. Context menu item for legacy behavior.
 * Fauna: Like Flora but with more modern math to get cleaner sound.
 * Flora: Dynamic oversampling.
