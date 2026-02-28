@@ -38,11 +38,11 @@ The plugin is designed so you can scan a module, make changes to it, for example
 **How it works**
 * Sweeps from 50 to 20k Hz with either 1v/oct or a +-5V sine depending on mode.
 * For each step of the sweep, it does a FFT and compares fundamental and its harmonics total sum against noise and aliasing total sum.
-* The result is displayed in a 0 dB (top) to -120 dB (bottom) graph, lower numbers are better.
+* The result is displayed in a 0 dB (top) to -144 dB (bottom) graph, lower numbers are better.
 * Also 100, 1k and 10k Hz are displayed (the worst result of frequency and its neighbor steps, so that aliasing cannot hide on top of a harmonic)  
 Note: The 1K and 10K are prime frequencies (997 Hz and 9973 Hz). That prevents aliasing artifacts from hiding inside exact integer multiples of standard sample rates.
 * The module waits for a zero-crossing before stepping to the next frequency to prevent audio clicks from corrupting the FFT buffer. So the scan progresses slower in the low frequencies and speeds up in the high.
-* Unplugging a cable will stop the scan.
+* Unplugging a cable or changing sample-rate will stop the scan.
 
 **Interpreting**
 * If a VCO scan ends in a horizontal line, most likely it does not support frequencies higher that the start of the line.
