@@ -1,4 +1,8 @@
 ## Changelog
+
+2.6.33 (not in library yet)
+* Scope: Fixed that in the polyphony menu the trig poly-voice selector was always gray.
+
 2.6.32 (not in library yet)
 * New modules: Lissajous, Myria and Au.
 * Fixed that HP filter used in scope for ac-coupling and in other modules, were using float instead of double for very tiny subtractions.
