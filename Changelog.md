@@ -1,6 +1,6 @@
 ## Changelog
 2.6.32 (not in library yet)
-* New modules: Lissajous, Big and Au.
+* New modules: Lissajous, Myria and Au.
 * Fixed that HP filter used in scope for ac-coupling and in other modules, were using float instead of double for very tiny subtractions.
 * Scope: Display is now blank in norm/single mode until trigger found. Fixed some display quirks at high time/div setting.
 
