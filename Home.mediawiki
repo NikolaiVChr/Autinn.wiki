@@ -28,6 +28,8 @@ Currently at version 2.6.31
 
 [[Standards|Autinn Standards]]
 
+[[Tools|Tools]]
+
 ==Polyphony==
 All modules are either dual or polyphony, except for:
 * Bass
