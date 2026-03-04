@@ -86,11 +86,11 @@ It will output triggers even during holdoff or freeze.
 
 * **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) when zoomed out, preventing disappearing peaks. That can however make CV signals look jagged, so with the CV buttons you can select input type.
 
-## Display Menu
+## Polyphony Menu
 
 ![Autinn Scope Menu](images/scope-menu.png)
 
-Clicking in display will open a the display menu. Clicking in the header (but not on DC/AC) will close the menu.
+Clicking in display will open the polyphony menu. Clicking in the menu header (but not on DC/AC) will close the menu.
 
 * Clicking on DC or AC will toggle DC or AC coupled for a specific channel.
 * Trig shows which polyphony voice is used as trigger when the specific channel is trigger source. Click on left or right arrow to change.  
