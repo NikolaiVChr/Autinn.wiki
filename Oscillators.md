@@ -31,7 +31,7 @@ Note that negative frequency from modulation is possible and will result in slav
 * Gain CV is 10V to reach 0 dB if knob is turned fully counter-clockwise.
 * A pulse or gate signal on hard sync CV input will toggle the mode.
 * Ext. sync CV will sync master oscillator.
-* The shape CV inputs have not been added to VCV Rack yet, they will be in next Autinn release.
+* The shape CV inputs is: 0V=sine, 1V=Triangle, 2V=Saw, 3V=Square, 3-5V PWM Square
 
 **CPU usage**
 * This is not a cheap module to run, especially in polyphonic mode.
