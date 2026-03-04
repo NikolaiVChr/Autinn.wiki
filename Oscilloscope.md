@@ -2,7 +2,7 @@
 
 ![Autinn Scope](images/scope-1.png)
 
-**Scope** is a high-performance, 4-channel oscilloscope (40 HP) designed for precise visualization of both audio and control voltages in VCV Rack. It features smart triggering, statistical analysis, and a rendering engine that preserves waveform outline even when zoomed out.
+**Scope** is a high-performance, 4-channel polyphonic oscilloscope (40 HP) designed for precise visualization of both audio and control voltages in VCV Rack. It features smart triggering, statistical analysis, and a rendering engine that preserves waveform outline even when zoomed out.
 
 
 **Overview**
@@ -85,6 +85,19 @@ It will output triggers even during holdoff or freeze.
 * *Measurements include:* Min/Max voltage, Peak-to-Peak (PP), Average, RMS, and Frequency (Hz). Plus the current trigger state.
 
 * **Rendering:** The rendering engine uses signal detection to help fast transients and high-frequency content get visually preserved (as a filled block) when zoomed out, preventing disappearing peaks. That can however make CV signals look jagged, so with the CV buttons you can select input type.
+
+## Display Menu
+
+![Autinn Scope Menu](images/scope-menu.png)
+
+Clicking in display will open a the display menu. Clicking in the header (but not on DC/AC) will close the menu.
+
+* Clicking on DC or AC will toggle DC or AC coupled for a specific channel.
+* Trig shows which polyphony voice is used as trigger when the specific channel is trigger source. Click on left or right arrow to change.  
+The trig voice is also used as X in X-Y mode when channel is selected as X.
+* In the 4x4 grid, you can select which poly voices to show.  
+If the channel is used as Y in X-Y mode, then all enabled voices will be used as Y except the trig voice.
+* At the bottom, it can be selected which channels to use as X and Y for X-Y mode.
 
 ## Context Menu
 
