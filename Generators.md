@@ -38,3 +38,10 @@ The output will include the inputted root note in 1st poly channel.
 Hover mouse over a lit light to see which chord is in use.
 
 ![image](https://user-images.githubusercontent.com/3764194/146287184-339ae601-5e80-4c39-9b50-328c59271fd9.png)
+
+## Myria
+
+![Autinn Myria](images/myria.png)
+
+Input a since note, it will output a polyphony 16 voice chord.
+
