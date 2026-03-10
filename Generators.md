@@ -43,5 +43,7 @@ Hover mouse over a lit light to see which chord is in use.
 
 ![Autinn Myria](images/myria.png)
 
-Input a since note, it will output a polyphony 16 voice chord.
+Input a since root note, it will output a polyphony 16 voice chord.
+
+You can control the chord type, the spread which is how dense the notes are clustered, and the 
 
