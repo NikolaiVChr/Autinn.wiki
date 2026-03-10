@@ -124,3 +124,8 @@ Note that this filter will distort low freq. slightly. It does that on real osci
 
 
 ![Autinn Scope Lissajous](images/scope-xy.png)
+
+# Autinn Lissajous
+
+A X-Y Lissajous oscilloscope.
+Use context menu to load a new image. Just copy some SVG graphics (but not text) before selecting the paste option.
