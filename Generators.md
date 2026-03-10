@@ -43,11 +43,11 @@ Hover mouse over a lit light to see which chord is in use.
 
 ![Autinn Myria](images/myria.png)
 
-Input a since root note, it will output a polyphony 16 voice chord.
+Input a single root note, it will output a polyphony 16 voice chord.
 
 You can control the chord type, the spread which is how dense the notes are clustered, and how many inversions.
 
-The display will show from octave 0 to 5 the spread of the notes.
+The display will show from octave 0 to 5 the position of the notes.
 
 ## Au
 
