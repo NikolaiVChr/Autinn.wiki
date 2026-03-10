@@ -60,7 +60,7 @@ Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it
 ### Trigger Modes
 
 * **AUTO:** Updates the display continuously. If a trigger is found, it syncs to it. If no trigger is found within a short timeout, it rolls the display so you can still see the signal.
-* **NORM:** Updates the display **only** when a valid trigger event occurs. The screen remains frozen if a trigger is not found.
+* **NORM:** Updates the display **only** when a valid trigger event occurs. The screen remains blank if a trigger is not found.
 * **SINGLE:** Waits for a single valid trigger event, updates the screen once, and then automatically engages FREEZE.
 * **X-Y:** Lissajous mode.  
 Maps **Channel A -> X<sub>1</sub>** and **Channel B -> Y<sub>1</sub>**.  
