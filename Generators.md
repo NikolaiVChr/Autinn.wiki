@@ -45,5 +45,12 @@ Hover mouse over a lit light to see which chord is in use.
 
 Input a since root note, it will output a polyphony 16 voice chord.
 
-You can control the chord type, the spread which is how dense the notes are clustered, and the 
+You can control the chord type, the spread which is how dense the notes are clustered, and how many inversions.
 
+The display will show from octave 0 to 5 the spread of the notes.
+
+## Au
+
+![Autinn Au](images/au.png)
+
+Input a polyphony 1v/ovt with up to 16 voices into 
