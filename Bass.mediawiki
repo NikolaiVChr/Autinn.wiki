@@ -4,11 +4,11 @@ A bass synth emulating a classic hardware synth.
 
 [[https://i.postimg.cc/g2pG1V34/image.png|Autinn Bass]]
 
-Send the audio tone into OSC input. Send the note gate/trigger into GATE input, and click the white button to select gate or trigger. Send accent gate into ACCENT input, it should be either on or off. Changing accent gate in middle of a note wont affect anything.
+Send the audio tone into OSC input. Send the note gate/trigger into GATE input, and click the white button to select gate or trigger. Send accent gate into ACCENT input, it should be either on or off. Changing accent gate in middle of a note wont affect anything, except during the very short attack at the start of the note (see Late accent below).
 
 Use accent knob to adjust how much accented notes are emphasized (higher volume and higher pitch if in fast succession). Both the picth and volume envelope is shaped different for accented notes.
 
-Use env mod knob to adjust the range of the envelope that controls the filter sweep. The way this knob works was redone, in old patches to use the new method use context menu and enable option "ENVMOD as Oct".
+Use env mod knob to adjust the range of the envelope that controls the filter sweep. The way this knob works was redone, in old patches to use the new method use context menu and select ENVMOD v2.
 
 Attack are fixed and extremely short for non accent notes, both for the vca and filter sweep.
 
@@ -25,3 +25,18 @@ I opted for no built in oscillator as people probably have their favorites. So i
 If the GATE input is set to gate the note output will end when the GATE is off. Is it set to trigger, the note will play out until next note. Do not mistake this for sustain, there is no sustain.
 
 [[https://s19.postimg.cc/qbxyvzxar/bass_lights.png|Bass module top rows of lights]]
+
+===Context menu===
+
+Some settings have versions. A patch saved before a setting existed loads as v1, so it keeps the sound it was made with. New modules, and modules reset with Initialize, use v2. You can switch an old patch to v2 at any time.
+
+* '''Oversample x2 / x4:''' How much the filter is oversampled. x2 is the default. x4 has less aliasing at high cutoffs, but uses more CPU.
+* '''ENVMOD:'''
+** v1: The env mod knob sets the sweep range in Hz. Same sweep in Hz at every cutoff, so it is relatively wider at low cutoffs.
+** v2: The env mod knob sets the sweep range in octaves, so the sweep sounds alike at every cutoff.
+* '''Late accent:''' In VCV Rack every cable delays the signal by one sample, so an accent that passes through one more module than the gate (a random or probability gate for example) arrives after the note has started.
+** v1: An accent 1 sample late still counts, and gives the strongest sweep, as if several accents came in a row. Later than that, no accent.
+** v2: An accent that arrives during the attack (the first few milliseconds of the note) counts, and sounds the same as if it had arrived on time.
+* '''Cutoff tuning:'''
+** v1: Low cutoff settings sound brighter with x4 oversampling and at higher engine sample rates, more so the lower the cutoff.
+** v2: The filter sounds the same at every sample rate and oversampling setting. Compared to v1 at 48 kHz, low cutoff settings sound a bit darker. Turn the cutoff up a little to get closer to the old sound.

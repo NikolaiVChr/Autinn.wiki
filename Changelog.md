@@ -1,9 +1,28 @@
 ## Changelog
 
-2.6.33 (not in library yet)
+2.6.35
+* Flora and Fauna: Polyphonic, using SIMD processing. Thanks to Vospi for the implementation. Context menu option for whether the number of voices comes from the audio inputs only, or also from the CV inputs.
+* Flora: More accurate cutoff tuning at low frequencies. Old patches keep the older tuning, it can be changed in context menu.
+* Fixed that Flora, Fauna and Mixer6 shared a context menu item (auto level), so changing it in one module could change it in another.
+* Scope: Context menu option for a 12 x 30 grid. 8 x 20 is still default.
+* Scope: The slowest time/div is now limited so a whole screen always fits in memory. The limit depends on the grid and the sample rate, and is shown in the time/div tooltip and the grid menu options.
+* Scope: Uses less memory on MetaModule, so the slowest time/div is lower there.
+* Scope: Fixed that a trigger source without a cable could trigger. Its source light is now dim instead of blinking.
+* Scope: Fixed display quirks at slow time/div: display clearing all at once, old data shaking or vanishing in chunks, drawing in two places after turning time/div up, and old data shimmering just right of the scanline. When AUTO finds a trigger after rolling, the rolled signal now stays to the right of the scanline instead of going blank.
+* Bass: Context menu option Late accent v2, an accent that arrives during the attack of the note now sounds the same as one on time. Old patches keep v1.
+* Bass: Context menu option Cutoff tuning v2, the filter sounds the same at every sample rate and oversampling setting. Low cutoffs sound a bit darker than in v1, so turn up cutoff slightly if needed. Old patches keep v1.
+* Bass: ENVMOD option in context menu is now chosen as v1 or v2, like the other versioned options. Patches are unaffected.
+* Bass: Initialize now resets oversampling to x2. Fixed that changing oversampling could glitch the sound.
+
+2.6.34
+* Scope: Context menu option to toggle scanline.
+* Scope: Fixed that in the polyphony menu the trig poly-voice selector was always gray.
+* 4ms Meta-Module build. (untested)
+
+2.6.33
 * Scope: Fixed that in the polyphony menu the trig poly-voice selector was always gray.
 
-2.6.32 (not in library yet)
+2.6.32
 * New modules: Lissajous, Myria and Au.
 * Fixed that HP filter used in scope for ac-coupling and in other modules, were using float instead of double for very tiny subtractions.
 * Scope: Display is now blank in norm/single mode until trigger found. Fixed some display quirks at high time/div setting.

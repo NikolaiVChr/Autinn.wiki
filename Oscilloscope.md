@@ -15,8 +15,7 @@
 * 3 trigger modes.
 * Freeze function.
 * Trigger on rising or falling edges.
-* 8 vertical divisions (industry standard for audio scopes).
-* 20 Horizontal divisions.
+* 8 x 20 divisions (8 vertical is industry standard for audio scopes), or 12 x 30 divisions.
 * When drawing signal with higher frequency than time/div setting, it displays waveforms so that the outline of the signal waveforms is preserved despite the lack of pixel resolution. (if CV input is not toggled)
 * AC or DC coupled inputs.
 
@@ -35,7 +34,18 @@ Range: **5 mV/Div** to **20 V/Div**.
 
 * **Time:** Sets the horizontal time resolution.  
 Range: **10 µs/Div** to **1.0 s/Div**.
-* The display features 20 horizontal divisions, offering a wide view of the signal history.
+* The display features 20 horizontal divisions (30 with the 12 x 30 grid), offering a wide view of the signal history.
+* **Slowest time/div:** Scope keeps a limited amount of signal in memory, so the slowest time/div depends on the grid and the sample rate. Turning the knob further does nothing more. The knob's tooltip shows the time/div actually used, and the grid options in the context menu show the slowest for the current sample rate.
+
+| Sample rate | 8 x 20 grid | 12 x 30 grid |
+|---|---|---|
+| 44.1 / 48 kHz | 1 s/div (the knob's slowest) | 0.79 / 0.73 s/div |
+| 96 kHz | 0.54 s/div | 0.36 s/div |
+| 192 kHz | 0.27 s/div | 0.18 s/div |
+| 384 kHz | 0.14 s/div | 0.09 s/div |
+| MetaModule at 48 kHz | 0.27 s/div | 0.18 s/div |
+
+  Close to the slowest setting, the old trace just right of where new data is being drawn can have a gap, because that part of the memory is being reused.
 
 * **Auto Time:** Automatically detects the frequency of the trigger source and adjusts the time to display a stable waveform.  
 *Note:* The number of cycles shown in auto-time mode can be configured in the right-click menu (default is 3).
@@ -56,6 +66,7 @@ Range: **100 µs** to **10 s**. Turning holdoff fully counter-clockwise turns it
 * The edge detection is hysteresis controlled with small positive offset (that can be reduced by using channel scale to zoom in). The offset is positive in the direction of detection. So setting trigger to 1.2V for rising edges, waits for signal to pass 1.2V and then for example 1.3V. For falling edges it wait for passing first 1.2V then 1.1V. The width of the trigger line in the display indicates the hysteresis width.
 
 * Note that the trigger point itself is positioned left, at the start of the display.
+* A source input without a cable never triggers: in AUTO the display rolls, and in NORM and SINGLE it waits for a cable.
 
 ### Trigger Modes
 
@@ -103,11 +114,14 @@ If the channel is used as Y in X-Y mode, then all enabled voices will be used as
 
 Right-click the module to access additional settings:
 
-* **Show Grid / Baselines / Centerline:** Toggle visual helpers.
+* **Show grid / baselines / centerline / scanline:** Toggle visual helpers.
+* **Grid:** **8 x 20 divisions** (default) or **12 x 30 divisions**. Each shows the slowest time/div it allows at the current sample rate.  
+The 12 divisions vertically make it easy to fit a 10 Vpp signal at 1 V/div, or a 20 Vpp signal at 2 V/div, with room to spare. The cells stay square on both grids, so X-Y plots stay round. The Pos knobs work in divisions of the grid in use.
 * **Auto-time periods:** Select how many waveform cycles to display when **Auto Time** is active (1, 3, 10, 25, or 50 cycles).
-* **Input type:** Setting these to CV or Audio to match what you feed in, improves the rendering of waveforms.
-* **AC coupled:** Enabling this will remove DC offset from a channel.  
+* **AC Coupling (Block DC):** Enabling this for a channel will remove its DC offset.  
 Note that this filter will distort low freq. slightly. It does that on real oscilloscopes too.
+* **Polyphony:** Per channel, which poly voices to show and which voice to trigger on. The same as in the polyphony menu.
+* **X-Y Plot Routing:** Which channels are X and Y for the two X-Y plots.
 
 ## Lights
 
@@ -118,6 +132,7 @@ Note that this filter will distort low freq. slightly. It does that on real osci
 * **Source light**
     * Color coded for which channel is selected as source.
     * Off means Ext. triggering is selected as source.
+    * Dim and steady when the source input has no cable.
     * Steady when filling the screen after found trigger.
     * Rapid blinking for scanning for trigger.
     * Slow fading in and out for holdoff.
