@@ -2,6 +2,10 @@
 
 Currently at version 2.6.35 in VCV library
 
+This manual is no longer up-to-date.
+
+The manual has moved to [https://library.vcvrack.com/Autinn#manual], just select a module then scroll down to see manual.
+
 [[images/lineup-2.6.29a.png|The Autinn plug-in modules 1]]
 
 [[images/lineup-2.6.29b.png|The Autinn plug-in modules 2]]
